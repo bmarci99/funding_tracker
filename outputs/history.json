@@ -681,12 +681,12 @@
       "source": "portal",
       "programme": "DIGITAL",
       "call_id": "",
-      "call_title": "The NCC-IS Cybersecurity Grant (FSTP)",
+      "call_title": "Financial support for start-ups registered in Estonia for developing new cybersecurity tools or services (Cyber Accelerator)",
       "status": "Open",
       "action_type": "",
       "deadline_model": "single-stage",
-      "opening_date": "2026-10-01",
-      "deadline": "2026-12-01",
+      "opening_date": "2025-05-12",
+      "deadline": "2027-07-02",
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": null,
@@ -713,7 +713,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:11.081306Z",
-      "content_hash": "ffbd2c924777",
+      "content_hash": "fcf6979d8be1",
       "ai": {},
       "consortium": ""
     },
@@ -8826,7 +8826,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -8855,7 +8855,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.238007Z",
-      "content_hash": "f16c489f2e79",
+      "content_hash": "52129d086074",
       "ai": {},
       "consortium": "required"
     },
@@ -8867,7 +8867,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -8896,7 +8896,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.238235Z",
-      "content_hash": "86386dfb5bd6",
+      "content_hash": "24928336590b",
       "ai": {},
       "consortium": "required"
     },
@@ -8908,7 +8908,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -8937,7 +8937,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.238469Z",
-      "content_hash": "d6714b0d6158",
+      "content_hash": "9edb049f393b",
       "ai": {},
       "consortium": "required"
     },
@@ -8949,7 +8949,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -8978,7 +8978,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.239129Z",
-      "content_hash": "b867df48eb28",
+      "content_hash": "8a3bd7ed9b12",
       "ai": {},
       "consortium": "required"
     },
@@ -8990,7 +8990,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -9019,7 +9019,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.239394Z",
-      "content_hash": "f476630f02a6",
+      "content_hash": "3d8c7a13f4fd",
       "ai": {},
       "consortium": "required"
     },
@@ -9031,7 +9031,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -9060,7 +9060,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.239601Z",
-      "content_hash": "974e719ded8d",
+      "content_hash": "e18aa2c571c2",
       "ai": {},
       "consortium": "required"
     },
@@ -9072,7 +9072,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -9101,7 +9101,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.239826Z",
-      "content_hash": "df3d4c538986",
+      "content_hash": "77f5bcd74c3b",
       "ai": {},
       "consortium": "required"
     },
@@ -9113,7 +9113,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Innovation Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -9142,7 +9142,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:16.240051Z",
-      "content_hash": "dcfb90772aba",
+      "content_hash": "1d10b9df950c",
       "ai": {},
       "consortium": "required"
     },
@@ -14736,12 +14736,12 @@
       "source": "portal",
       "programme": "HORIZON",
       "call_id": "",
-      "call_title": "European Partnership on Innovative SMEs/Innowwide CALL 5",
-      "status": "Open",
+      "call_title": "European Partnership on Innovative SMEs/Eurostars: joint transnational call for proposals (CALL 12 of Eurostars-3)",
+      "status": "Forthcoming",
       "action_type": "",
       "deadline_model": "single-stage",
-      "opening_date": "2026-10-01",
-      "deadline": "2026-12-01",
+      "opening_date": "2026-12-17",
+      "deadline": "2027-03-04",
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": null,
@@ -14753,22 +14753,22 @@
       ],
       "summary": "",
       "country": "",
-      "fit_score": 0,
+      "fit_score": 2,
       "fit_verdict": "",
       "fit_theme": "",
       "fit_theme_label": "",
       "fit_breakdown": {
         "theme": 0,
-        "packs": 0,
+        "packs": 2,
         "instrument": 0,
         "conditions": 0,
         "penalty": 0
       },
-      "interest_score": 0.0,
+      "interest_score": 2.0,
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:18.674894Z",
-      "content_hash": "2b4812726beb",
+      "content_hash": "e34342345ddd",
       "ai": {},
       "consortium": ""
     },
@@ -23048,7 +23048,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2027-01-14",
+      "deadline": "2027-07-08",
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": null,
@@ -23075,29 +23075,28 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:30.671320Z",
-      "content_hash": "c1f1725c57b5",
+      "content_hash": "6604a14721bb",
       "ai": {
         "applicable": false,
         "ai_score": 30,
-        "confidence": 50,
+        "confidence": 40,
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A projektötletünk a társadalmi átalakulások megértésére és a tudományos ismeretek társadalmi struktúrákba való átültetésére összpontosítana, különös figyelmet fordítva az ETHEA társasági AI platformunkra, amely segíthet a társadalmi interakciók javításában az egészségügyben és az oktatásban.",
-        "entity": "Pannon Business Network Association, mivel a pályázat non-profit szervezeteket is támogat.",
+        "angle": "A projektötletünk a társadalmi átalakulások megértésére és a tudományos ismeretek társadalmi struktúrákba való átültetésére összpontosítana, különösen az idősek gondozásában, ahol a humanoid fej és az ETHEA társaság segíthet a társadalmi interakciók javításában.",
+        "entity": "Pannon Business Network Association, mivel a non-profit státuszunk lehetővé teszi a 100%-os finanszírozást.",
         "partners": [
-          "egyetemek",
-          "egészségügyi intézmények",
+          "egyetemi kutatók",
           "szociális szolgáltatók",
-          "kormányzati ügynökségek"
+          "idősgondozási intézmények"
         ],
         "risks": [
-          "a pályázat nem technológiai fejlesztésre összpontosít",
-          "a pályázat célcsoportja nem illeszkedik a humanoid robotokhoz",
-          "a verseny erős lehet a társadalmi kutatások terén"
+          "a pályázat nem technológiai fejlesztést támogat",
+          "a társadalmi kutatásokra összpontosít, nem a robotikára",
+          "a konzorcium kialakítása nem biztos, hogy releváns partnereket vonz"
         ],
-        "next_step": "Olvassuk át a VolkswagenStiftung honlapján a pályázati útmutatót, hogy pontosan megértsük a benyújtási követelményeket.",
-        "summary": "A pályázat a társadalmi átalakulások megértésére és a tudományos ismeretek társadalmi struktúrákba való átültetésére összpontosít."
+        "next_step": "Olvassuk el a VolkswagenStiftung pályázati útmutatóját, hogy jobban megértsük a pályázati követelményeket.",
+        "summary": "A pályázat célja a társadalmi átalakulások megértése és a tudományos ismeretek társadalmi struktúrákba való átültetése."
       },
       "consortium": "optional"
     },
@@ -23238,17 +23237,17 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2027-03-03",
+      "deadline": "2027-08-01",
       "call_budget": null,
       "contribution_min": null,
-      "contribution_max": 2182150.0,
+      "contribution_max": 2172233.0,
       "expected_grants": null,
       "funding_rate": "100% (typ.)",
       "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
       "tags": [
         "DE"
       ],
-      "summary": "Volltextsuche (Suche in Titel, Beschreibung, Institution, Projektleiter, Projektnummer) Volltextsuche (Suche in Titel, Beschreibung, Institution, Projektleiter, Projektnummer) 4329 Projekte gefunden Sortieren nach Startdatum Anzeigen: 10 Kirchengeschichte Roms in der Antike Martin Wallraff Ludwig-Ma",
+      "summary": "Volltextsuche (Suche in Titel, Beschreibung, Institution, Projektleiter, Projektnummer) Volltextsuche (Suche in Titel, Beschreibung, Institution, Projektleiter, Projektnummer) 4376 Projekte gefunden Sortieren nach Startdatum Anzeigen: 10 Spin, Magnetic Sensing and Energy Conversion Helmut Zacharias ",
       "country": "DE",
       "fit_score": 0,
       "fit_verdict": "",
@@ -23265,7 +23264,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:30.671419Z",
-      "content_hash": "8baa3f2cc851",
+      "content_hash": "6bbf4e46b7ab",
       "ai": {
         "applicable": false,
         "ai_score": 30,
@@ -23273,20 +23272,20 @@
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A projektötletünk a humán-humanoid interakció intelligencia platformunk (ETHEA) alkalmazására összpontosítana az oktatásban, de a pályázati szöveg nem említi kifejezetten a robotikát vagy az AI-t, így nem tudunk hitelesen pályázni.",
-        "entity": "Pannon Business Network Association, mivel non-profitként 100%-os támogatási arányra vagyunk jogosultak.",
+        "angle": "A projektötletünk a humán-humanoid interakció intelligencia platformunk (ETHEA) és az egészségügyi alkalmazások, különösen az onkológiai területen való felhasználás köré épülne, de a felhívás szövege nem utal kifejezetten technológiai fejlesztésekre.",
+        "entity": "Pannon Business Network Association (HU non-profit), mivel a pályázat 100%-os támogatást kínál, de nem biztos, hogy a technológiai fejlesztéseink relevánsak.",
         "partners": [
-          "oktatási intézmények",
-          "kutatóintézetek",
-          "technológiai partnerek"
+          "egyetemi kutatóintézetek",
+          "egészségügyi intézmények",
+          "szakmai szervezetek"
         ],
         "risks": [
-          "a pályázat nem technológiai fejlesztéseket céloz meg",
-          "a pályázati szöveg hiányos",
-          "nincs elegendő relevancia a projektünk számára"
+          "a pályázat nem kifejezetten technológiai fejlesztésekre vonatkozik",
+          "a verseny erős lehet a nem technológiai projektek között",
+          "a pályázati szöveg hiányos"
         ],
-        "next_step": "Ellenőrizni kell a VolkswagenStiftung honlapján a pályázati feltételeket és a releváns projekteket.",
-        "summary": "A pályázat különböző tudományos és társadalmi projektek támogatására vonatkozik."
+        "next_step": "Olvassuk át a VolkswagenStiftung pályázati útmutatóját, hogy pontosan megértsük a pályázati feltételeket.",
+        "summary": "A pályázat társadalmi átalakulásokkal kapcsolatos projekteket támogat."
       },
       "consortium": "optional"
     },
@@ -23330,8 +23329,24 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:34.250433Z",
       "content_hash": "645f16cd6a32",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat nem kifejezetten technológiai fejlesztéseket céloz meg, így a humanoid fej vagy az ETHEA társaság nem illeszkedik a célokhoz. A projektötletünk, amely a társadalmi robotikát célozza meg, nem talál releváns támogatást ebben a keretben.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket céloz meg, így nem releváns számunkra.",
+          "Nincs lehetőségünk pályázni, mivel nem invitálták meg a javaslatunkat."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A Robert Bosch Stiftung pályázata a támogatási folyamat átláthatóságára összpontosít, és nem technológiai fejlesztéseket finanszíroz."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:b24f190e37",
@@ -23958,8 +23973,24 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:36.772750Z",
       "content_hash": "84f2b900f000",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A hívás célja a kulturális és társadalmi projektek támogatása, de nem kifejezetten a robotika vagy az AI technológiák fejlesztésére összpontosít. A humanoid fej és az ETHEA társaságunk nem illeszkedik a hívás által megcélzott témákhoz.",
+        "entity": "PBN Germany GmbH nem lenne megfelelő, mivel a hívás nem technológiai fejlesztéseket céloz meg.",
+        "partners": [],
+        "risks": [
+          "A hívás nem technológiai fejlesztéseket támogat, így nem releváns számunkra.",
+          "Nincs konkrét partneri lehetőség, mivel a hívás nem a mi területünkre vonatkozik."
+        ],
+        "next_step": "Nincs további lépés, mivel a hívás nem releváns számunkra.",
+        "summary": "A hívás kulturális és társadalmi projektek támogatására irányul."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:a2dda60936",
@@ -24099,8 +24130,29 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:39.896394Z",
       "content_hash": "bcce7e40b249",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 54,
+        "confidence": 70,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk az ETHEA platform és a humanoid fej fejlesztésének összekapcsolása az emberi és technológiai kapcsolatok tudományos vizsgálatával, különös figyelmet fordítva az egészségügyi alkalmazásokra, például onkológiára és az idősek digitális támogatására.",
+        "entity": "PBN Germany GmbH, mivel a német alapítványokhoz való alkalmazás során a for-profit státusz előnyös lehet.",
+        "partners": [
+          "egyetemi kutatóintézetek",
+          "egészségügyi szolgáltatók",
+          "technológiai fejlesztő cégek"
+        ],
+        "risks": [
+          "a pályázat szűk terjedelme miatt a versenytársak erős jelenléte",
+          "a pályázati feltételek nem egyértelműsége",
+          "a projekt költségvetésének és időkeretének pontos meghatározása"
+        ],
+        "next_step": "Olvassuk el a pályázati útmutatót a Daimler und Benz Stiftung weboldalán, hogy pontosabb információkat nyerjünk a pályázati követelményekről.",
+        "summary": "A pályázat a tudomány és a technológia közötti kapcsolatok kutatásának támogatására irányul."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:92b993b05e",
@@ -24198,8 +24250,25 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:41.920659Z",
       "content_hash": "966a27ee6417",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A Carlsberg Alapítvány pályázata elsősorban dán kutatási intézmények számára készült, és nem kifejezetten a robotika vagy az AI technológiai fejlesztésekre összpontosít. A humanoid fej és az ETHEA társaságunk nem illeszkedik a pályázat célkitűzéseihez.",
+        "entity": "PBN Association HU non-profit, de nem valószínű, hogy sikeres pályázatot nyújtanánk be.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem a mi szakterületünkre vonatkozik.",
+          "A pályázat célja nem a technológiai fejlesztések támogatása.",
+          "A dán kutatási intézmények dominálnak."
+        ],
+        "next_step": "Nézzük meg a Carlsberg Alapítvány honlapját a következő pályázati lehetőségekért.",
+        "summary": "A pályázat a dán kutatási intézmények számára nyújt támogatást, elsősorban alapkutatási és tudományos kommunikációs projektekhez."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:c61a369c9e",
@@ -25120,8 +25189,29 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:11:50.878345Z",
       "content_hash": "f24e528fc700",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk az ETHEA platform és a humanoid fej fejlesztésére összpontosítana, amely segíthet az oktatásban és az egészségügyben, különösen a rákos betegek támogatásában. A Klaus Tschira Stiftung által támogatott kutatási területek nem világosak, de a humanoid robotok és a társas AI fejlesztése nem szerepel kifejezetten a felhívásban.",
+        "entity": "PBN Germany GmbH, mivel a német alapítványokhoz való hozzáférés és a 100%-os finanszírozás érdekében a német for-profit entitás a legmegfelelőbb.",
+        "partners": [
+          "egyetemi kutatóintézetek",
+          "egészségügyi intézmények",
+          "oktatási intézmények"
+        ],
+        "risks": [
+          "a felhívás nem kifejezetten támogatja a technológiai fejlesztéseket",
+          "a pályázati feltételek nem világosak",
+          "a projekt mérete és költségvetése ismeretlen"
+        ],
+        "next_step": "Kapcsolatba lépni a Klaus Tschira Stiftung-al a pályázati feltételek tisztázása érdekében.",
+        "summary": "A felhívás célja a kutatási projektek támogatása, de nem világos, hogy a technológiai fejlesztések, mint a humanoid robotok, támogatottak-e."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:ed1de54db0",
@@ -25764,8 +25854,25 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:27.743913Z",
       "content_hash": "92bd88fffcf9",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A pályázat a neurológiai kutatásokra összpontosít, és nem hívja meg a robotikai vagy AI technológiák fejlesztését, így a humanoid fej vagy az ETHEA társalgó platform nem illeszkedik a célokhoz.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem vonatkozik ránk.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem a mi szakterületünkre vonatkozik.",
+          "Nincs lehetőségünk a pályázatban való részvételre.",
+          "A pályázat nem hívja meg a technológiai fejlesztéseket."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a neurológiai kutatások támogatására irányul, különösen a dán egyetemeken és kórházakban történő kutatói pozíciók létrehozására."
+      },
+      "consortium": "required"
     },
     {
       "id": "found:79b2e10ae8",
@@ -26050,8 +26157,24 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:27.744024Z",
       "content_hash": "4acf8c37f565",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "Ez a pályázat a dán biomedikai kutatásokat támogatja, és nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, amelyeket fejlesztünk.",
+        "entity": "Nincs megfelelő entitásunk, amely pályázhatna, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem a mi szakterületünkre vonatkozik.",
+          "Nincs lehetőségünk a pályázat keretein belül való részvételre."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat célja, hogy támogatást nyújtson dán kutatók számára nemzetközi vendégkutatók meghívására a neurológia területén."
+      },
+      "consortium": "solo"
     },
     {
       "id": "found:91414a4b82",
@@ -26093,8 +26216,21 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:27.744044Z",
       "content_hash": "71b89af27e5c",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "A pályázat célja a dán kutatók külföldi kutatási látogatásainak támogatása, ami nem illeszkedik a humanoid robotok vagy a társas AI fejlesztéséhez, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat célja a dán kutatók külföldi kutatási látogatásainak támogatása, különösen a neurológia területén."
+      },
+      "consortium": "solo"
     },
     {
       "id": "found:d1e571f3c5",
@@ -26108,7 +26244,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": null,
+      "deadline": "2027-02-04",
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": 13400.0,
@@ -26135,7 +26271,7 @@
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:27.744064Z",
-      "content_hash": "98c5510a41d4",
+      "content_hash": "d78bb63ab0a4",
       "ai": {
         "applicable": false,
         "ai_score": 0,
@@ -26143,16 +26279,16 @@
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "solo",
-        "angle": "A pályázat a tudományos sokszínűség előmozdítását jutalmazza, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. A mi projektjeink nem illeszkednek a díj célkitűzéseihez.",
-        "entity": "Nincs megfelelő entitás, mivel a pályázat nem releváns számunkra.",
+        "angle": "A pályázat célja a tudományos sokszínűség előmozdítása, amely nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. Ezért a mi projektjeink nem illeszkednek a pályázat kereteibe.",
+        "entity": "nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket támogat.",
         "partners": [],
         "risks": [
-          "A pályázat nem technológiai fejlesztéseket támogat.",
-          "A díj személyes elismerés, nem projektfinanszírozás.",
-          "Nincs lehetőség konzorciumra, mivel a pályázat egyéni jelölésről szól."
+          "A pályázat nem technológiai fejlesztéseket támogat, így nem releváns számunkra.",
+          "A pályázat egyéni jelölteknek szól, nem szervezeteknek.",
+          "A pályázat célja a tudományos sokszínűség, nem a robotika vagy AI."
         ],
         "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
-        "summary": "A Lundbeck Alapítvány Tudományos Gazdagító Díja a tudományos sokszínűség előmozdítását jutalmazza a biomedikai és egészségügyi területeken."
+        "summary": "A pályázat a tudományos sokszínűség előmozdítását célzó egyéni díjat támogat a biomedikai és egészségügyi területeken."
       },
       "consortium": "solo"
     },
@@ -26440,8 +26576,24 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:32.179938Z",
       "content_hash": "1733e3f1b53f",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A Kone Alapítvány pályázata nem kifejezetten technológiai fejlesztéseket céloz meg, így a humanoid fej vagy az ETHEA társalgó platform nem illeszkedik a célkitűzéseikhez. A pályázat inkább a már elnyert támogatások kezelésére vonatkozik.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem releváns számunkra.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket céloz, így nem releváns számunkra.",
+          "Nincs konkrét projektötlet, ami illeszkedne a pályázathoz."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem alkalmazható számunkra.",
+        "summary": "A Kone Alapítvány pályázata a már elnyert támogatások kezelésére vonatkozik, nem technológiai fejlesztésekre."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:b7cef539ff",
@@ -26483,8 +26635,25 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:32.179964Z",
       "content_hash": "b26a74ee85d8",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A Kone Alapítvány pályázata a demokrácia és társadalmi igazságosság megértésére összpontosít, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. A projektötletünk, amely a humán-humanoid interakcióra épít, nem illeszkedik a pályázat célkitűzéseihez.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket céloz meg.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket támogat.",
+          "A pályázat célja nem illeszkedik a mi projektjeinkhez.",
+          "Nincs konkrét partneri lehetőség."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A Kone Alapítvány pályázata a demokrácia és társadalmi igazságosság megértésére irányul."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:d4ae0c3010",
@@ -26526,8 +26695,25 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:32.179988Z",
       "content_hash": "aed5204b4a24",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A Kone Alapítvány pályázata nem kifejezetten technológiai fejlesztésekre összpontosít, így a humanoid fej vagy az ETHEA társaság nem illeszkedik a célkitűzéseikhez. A pályázat inkább művészeti és kutatási projektek támogatására irányul.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket támogat, így nem releváns számunkra.",
+          "A pályázati szöveg hiányos, ami csökkenti a bizalmat a pályázat relevanciájában.",
+          "Nincs konkrét információ a pályázati feltételekről."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A Kone Alapítvány pályázata művészeti és kutatási projektek támogatására irányul."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:430421e9c6",
@@ -26992,8 +27178,28 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:12:52.248301Z",
       "content_hash": "19ba36eeee99",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 25,
+        "confidence": 60,
+        "is_open_call": false,
+        "tech_explicit": true,
+        "consortium": "required",
+        "angle": "A projektötletünk a humanoid fej és az ETHEA társaság fejlesztésére összpontosítana, amely a katonai és polgári védelem területén alkalmazható, különösen a szimulációs és tréningrendszerekben. A társadalmi interakcióra és a mesterséges intelligenciára épülő megoldásaink relevánsak lehetnek a védelmi technológiák fejlesztésében.",
+        "entity": "PBN Germany GmbH, mivel a pályázat németországi alapú és a for-profit szervezetek számára van nyitva.",
+        "partners": [
+          "Hochschulen in NRW",
+          "Forschungsinstitute",
+          "Kleine und mittlere Unternehmen (KMU)"
+        ],
+        "risks": [
+          "A pályázat kizárólag németországi partnereket igényel, ami korlátozhatja a részvételünket.",
+          "A projekt relevanciája a katonai védelem szempontjából nem biztos, hogy elég erős."
+        ],
+        "next_step": "Kapcsolatba lépni a helyi egyetemekkel és kutatóintézetekkel, hogy potenciális partnerségeket alakítsunk ki.",
+        "summary": "A pályázat a polgári és katonai védelemhez kapcsolódó innovációk fejlesztését támogatja."
+      },
+      "consortium": "required"
     },
     {
       "id": "found:5b1e7e3a97",
@@ -29057,18 +29263,18 @@
       ],
       "summary": "For Users Science Domains HPC Infrastructure HPC Access User Services and Support GCS Tools Supercomputing und Artificial Intelligence Visualization Results Latest Results Astrophysics Engineering and CFD Elementary Particle Physics Environment and Energy Life Sciences Materials Science and Chemistr",
       "country": "DE",
-      "fit_score": 6,
+      "fit_score": 8,
       "fit_verdict": "",
       "fit_theme": "",
       "fit_theme_label": "",
       "fit_breakdown": {
         "theme": 0,
-        "packs": 6,
+        "packs": 8,
         "instrument": 0,
         "conditions": 0,
         "penalty": 0
       },
-      "interest_score": 6.0,
+      "interest_score": 8.0,
       "interest_hits": [],
       "interest_for": [],
       "first_seen": "2026-09-21T15:13:05.640071Z",
@@ -29492,8 +29698,25 @@
       "interest_for": [],
       "first_seen": "2026-09-21T15:13:09.199740Z",
       "content_hash": "226294f01ccb",
-      "ai": {},
-      "consortium": ""
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázati felhívás nem tartalmaz konkrét technológiai fejlesztést vagy pilot projektet, amely a humanoid fejünkhöz vagy az ETHEA társaságunkhoz kapcsolódna. A projektötleteink, mint például az onkológiai vagy oktatási alkalmazások, nem illeszkednek a felhívás céljához.",
+        "entity": "Nincs olyan entitásunk, amelyik pályázhatna, mivel a felhívás nem releváns számunkra.",
+        "partners": [],
+        "risks": [
+          "Nincs releváns pályázati lehetőség",
+          "A felhívás nem technológiai fejlesztéseket céloz meg",
+          "Nincs konkrét pályázati cél"
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a felhívás nem releváns számunkra.",
+        "summary": "A felhívás egy panaszkezelési eljárás sablonját tartalmazza, amelyet a vezető partnerek használhatnak, ha a projektjük nem nyert."
+      },
+      "consortium": "optional"
     },
     {
       "id": "found:87fda529cf",
@@ -36172,10 +36395,27 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötlet, amely összeköti a humanoid fejünket és az ETHEA társalgó platformunkat a hormonmonitorozás területével, nem elég konkrét, mivel a felhívás nem a humanoid robotok vagy társalgó AI fejlesztésére összpontosít.",
+        "entity": "PBN Germany GmbH, mivel a felhívás német alapítvány által finanszírozott.",
+        "partners": [],
+        "risks": [
+          "A felhívás nem a mi technológiánkra összpontosít, így a versenyképességünk alacsony.",
+          "A felhívás célja a hormonmonitorozás, ami nem illeszkedik a humanoid robotokhoz.",
+          "Nincs konkrét lehetőség a technológiai pilotok számára."
+        ],
+        "next_step": "Olvassuk el a felhívás részleteit, hogy megerősítsük a technológiai illeszkedést.",
+        "summary": "A felhívás célja a folyamatos hormonmonitorozásra alkalmas bioszenzorok fejlesztése."
+      },
       "first_seen": "2026-09-22T08:06:08.159745Z",
       "content_hash": "f088b7b448fa",
-      "consortium": ""
+      "consortium": "optional"
     },
     {
       "id": "found:76c3560b32",
@@ -36480,7 +36720,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-11-30",
+      "deadline": null,
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": 9600000.0,
@@ -36513,19 +36753,18 @@
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "required",
-        "angle": "Ez a pályázat az AI-natív chip tervezésére összpontosít, amely nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektötlettel előállni.",
-        "entity": "Nincs megfelelő entitás, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "angle": "A hívás a chip tervezésére összpontosít, amely nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektet benyújtani.",
+        "entity": "PBN Germany GmbH nem alkalmas, mivel a hívás nem a mi szakterületünkre vonatkozik.",
         "partners": [],
         "risks": [
-          "A pályázat nem technológiai fejlesztésre vonatkozik, így nem vagyunk versenyképesek.",
-          "Nincs releváns tapasztalatunk chip tervezésében.",
-          "A pályázat célja nem illeszkedik a kutatási irányainkhoz."
+          "A hívás nem a humanoid robotok vagy társas AI fejlesztésére vonatkozik.",
+          "A pályázati feltételek nem illeszkednek a technológiai profilunkhoz."
         ],
-        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
-        "summary": "A pályázat célja AI-natív chipek tervezése, amelyek gyorsítják a chipfejlesztést."
+        "next_step": "Nincs további lépés, mivel a hívás nem releváns számunkra.",
+        "summary": "A hívás célja a mesterséges intelligencia számára készült chip tervezésének felgyorsítása."
       },
       "first_seen": "2026-09-23T08:12:22.896322Z",
-      "content_hash": "b4dbddd9e101",
+      "content_hash": "c3afe0891394",
       "consortium": "required"
     },
     {
@@ -37076,10 +37315,26 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A mélyfakes elleni küzdelem nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, így a projektötletünk nem illeszkedik a felhívás céljaihoz.",
+        "entity": "Nincs megfelelő entitásunk, mivel a felhívás nem releváns számunkra.",
+        "partners": [],
+        "risks": [
+          "A felhívás nem a mi szakterületünkre vonatkozik.",
+          "Nincs releváns technológiai kapcsolat a projektünk és a felhívás között."
+        ],
+        "next_step": "Nincs szükség további lépésekre, mivel a felhívás nem releváns számunkra.",
+        "summary": "A felhívás a mélyfakes észlelésére és megelőzésére irányuló innovációkat keres."
+      },
       "first_seen": "2026-09-28T05:40:33.057603Z",
       "content_hash": "b3900b6a2e6b",
-      "consortium": ""
+      "consortium": "optional"
     },
     {
       "id": "found:adfb977dbe",
@@ -37979,7 +38234,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-BRIDGING-2027-05",
       "call_title": "Bridging actions 2027",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Coordination and Support Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-01",
@@ -37990,7 +38245,18 @@
       "expected_grants": 1,
       "funding_rate": "100%",
       "funding_rate_note": "standard rate for HORIZON Coordination and Support Actions",
-      "tags": [],
+      "tags": [
+        "Capacity building",
+        "EEN",
+        "Enterprise Europe Network",
+        "Financial Support for Third Parties",
+        "Gender Equality in R&I",
+        "MSCA",
+        "Marie Skłodowska-Curie Actions",
+        "Researcher mobility",
+        "SME support scheme",
+        "Skills shortages"
+      ],
       "summary": "Expected Outcome: Establishment of an SME support scheme through the Enterprise Europe Network, which delivers transnational skills-matching, recruitment support, and innovation management services to innovative SMEs across Europe. This support scheme has the following expected outcomes: Innovative ",
       "country": "",
       "fit_score": 2,
@@ -38009,7 +38275,7 @@
       "interest_for": [],
       "ai": {},
       "first_seen": "2026-10-05T05:49:22.792509Z",
-      "content_hash": "ef6de38ae764",
+      "content_hash": "a9b8c97be7f2",
       "consortium": "optional"
     },
     {
@@ -39141,7 +39407,7 @@
       "programme": "HORIZON",
       "call_id": "HORIZON-CL5-2027-02",
       "call_title": "BATTERIES and ENERGY",
-      "status": "Forthcoming",
+      "status": "Open",
       "action_type": "Coordination and Support Actions",
       "deadline_model": "single-stage",
       "opening_date": "2026-12-03",
@@ -39172,7 +39438,7 @@
       "ai": {},
       "consortium": "optional",
       "first_seen": "2026-10-12T05:45:52.317373Z",
-      "content_hash": "d9b97b893231"
+      "content_hash": "32ec2e8857c5"
     },
     {
       "id": "HORIZON-CL6-2023-GOVERNANCE-01-13",
@@ -39648,8 +39914,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötlet, amely összeköti a humanoid fejünket és az ETHEA társaságot, nem illeszkedik a pályázat célkitűzéseihez, mivel a felhívás a neurológiai kutatásokra és klinikai tudományokra összpontosít, nem pedig technológiai fejlesztésekre.",
+        "entity": "Nincs megfelelő entitás, amely pályázhatna, mivel a felhívás nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket támogat, így nem releváns számunkra.",
+          "A pályázat célja a neurológiai kutatás, amely nem kapcsolódik a humanoid robotokhoz.",
+          "A pályázat nem invitál technológiai partnereket."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a neurológiai kutatások és klinikai tudományok finanszírozására vonatkozik."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:47:29.430647Z",
       "content_hash": "51d47a4faf52"
     },
@@ -39736,8 +40019,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "Ez a pályázat a tudományos kutatások innovációvá történő átültetésére összpontosít, de nem hívja meg a robotika vagy az AI technológiák fejlesztését. A humanoid fej vagy az ETHEA társaságunk nem illeszkedik a felhívás céljaihoz.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem a mi szakterületünkre vonatkozik.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem a robotika vagy AI technológiákra vonatkozik.",
+          "Nincs lehetőségünk a pályázatban való részvételre.",
+          "A pályázat kizárólag svéd egyetemeken dolgozó tudósok számára elérhető."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat célja a tudományos kutatások innovációvá történő átültetése az élettudományok területén."
+      },
+      "consortium": "required",
       "first_seen": "2026-10-12T05:47:31.451838Z",
       "content_hash": "23e54df704e0"
     },
@@ -39779,8 +40079,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "A pályázat anyaga kifejezetten anyagtudományi kutatásokra vonatkozik, és nem hívja fel a figyelmet a robotika, AI vagy ember-gép interakciós technológiák fejlesztésére. Ezért a humanoid fejünkkel vagy az ETHEA társaságunkkal nem tudunk releváns projektet benyújtani.",
+        "entity": "Nincs megfelelő entitás, amely pályázhatna, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem a mi szakterületünkre vonatkozik.",
+          "Nincs lehetőségünk releváns projektet benyújtani.",
+          "A pályázat célcsoportja kizárólag svéd egyetemeken dolgozó tudósok."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat célja az anyagtudományi kutatásokból származó korai felfedezések innovációvá alakítása."
+      },
+      "consortium": "solo",
       "first_seen": "2026-10-12T05:47:31.452089Z",
       "content_hash": "192d8851af8e"
     },
@@ -39822,8 +40139,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 50,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A pályázat célja az akadémiai kutatások innovációvá való átfordítása, ami nem illeszkedik a humanoid robot fejünk vagy az ETHEA társasági AI platformunk fejlesztéséhez. A projektünk nem felel meg a pályázatban megfogalmazott tudományos alkalmazás követelményeinek.",
+        "entity": "Nincs olyan entitásunk, amelyik pályázhatna, mivel a pályázat kizárólag svéd egyetemeken dolgozó tudósok számára elérhető.",
+        "partners": [],
+        "risks": [
+          "A pályázat kizárólag svéd egyetemeken dolgozó tudósok számára elérhető.",
+          "A pályázat nem támogatja a robotikai vagy AI technológiák fejlesztését.",
+          "A pályázat célja nem illeszkedik a mi projektjeinkhez."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat célja az akadémiai kutatások innovációvá való átfordítása AI, kvantumtechnológiák vagy ICT területén."
+      },
+      "consortium": "required",
       "first_seen": "2026-10-12T05:47:31.452308Z",
       "content_hash": "a18cc1bc456d"
     },
@@ -40104,8 +40438,29 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A projektötletünk a humán-humanoid interakció intelligencia platformunk (ETHEA) és a humanoid fej fejlesztésére összpontosítana, különösen az onkológiai ellátásban, de a pályázat szövege nem hívja meg a technológiai fejlesztéseket.",
+        "entity": "Pannon Business Network Association (HU non-profit), mivel a pályázat a tudományos kutatásra összpontosít, és a non-profit státuszunk segíthetne a pályázat benyújtásában.",
+        "partners": [
+          "svéd egyetemek",
+          "kutatási intézetek",
+          "orvosi intézmények"
+        ],
+        "risks": [
+          "A pályázat nem technológiai fejlesztésekre összpontosít.",
+          "A pályázat csak svéd intézmények által benyújtott projektekre vonatkozik.",
+          "A pályázat nem fogad el nem svéd kutatókat."
+        ],
+        "next_step": "Olvassuk el a pályázati útmutatót, hogy pontosan megértsük a benyújtási követelményeket és a szükséges partnereket.",
+        "summary": "A pályázat tudományos potenciállal rendelkező kutatási projekteket támogat."
+      },
+      "consortium": "required",
       "first_seen": "2026-10-12T05:47:31.453087Z",
       "content_hash": "53f88ed6ae30"
     },
@@ -40149,8 +40504,21 @@
         "⚠ defence"
       ],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": false,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "Ez a pályázat a Wallenberg Akadémiai Ösztöndíjasok számára nyújt lehetőséget a finanszírozás meghosszabbítására, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. A mi projektjeink, mint az ETHEA és az ETHEA Face, nem illeszkednek a pályázat célkitűzéseihez.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem releváns számunkra.",
+        "partners": [],
+        "risks": [],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a Wallenberg Akadémiai Ösztöndíjasok számára nyújt finanszírozási meghosszabbítást a svéd egyetemeken."
+      },
+      "consortium": "solo",
       "first_seen": "2026-10-12T05:47:31.453269Z",
       "content_hash": "a0db77c7a6e6"
     },
@@ -40194,8 +40562,25 @@
         "⚠ military"
       ],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "Ez a pályázat fiatal kutatók számára készült, és nem kifejezetten technológiai fejlesztésekre vagy robotikára vonatkozik, így nem illeszkedik a humanoid fejünkhöz vagy az ETHEA társasághoz.",
+        "entity": "Nincs megfelelő entitás, amely pályázhatna, mivel a pályázat nem technológiai fejlesztéseket céloz.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztésekre vonatkozik.",
+          "A pályázat célcsoportja fiatal kutatók, nem szervezetek.",
+          "Nincs lehetőségünk a pályázat keretein belül való részvételre."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat fiatal kutatók számára nyújt támogatást különböző tudományágakban, de nem technológiai fejlesztéseket finanszíroz."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:47:31.453452Z",
       "content_hash": "87b44b693672"
     },
@@ -40360,8 +40745,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 60,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A hívás a társadalomtudományok és humán tudományok infrastrukturális fejlesztésére összpontosít, ami nem illeszkedik a humanoid robotok vagy a társas AI fejlesztéséhez, amely a mi projektjeink középpontjában áll.",
+        "entity": "Nincs megfelelő entitás, mivel a hívás nem a technológiai fejlesztésre összpontosít.",
+        "partners": [],
+        "risks": [
+          "A hívás nem támogatja a technológiai fejlesztéseket.",
+          "A pályázat nem illeszkedik a mi szakterületünkhöz.",
+          "Nincs releváns projektötlet a hívás keretein belül."
+        ],
+        "next_step": "Nincs további lépés, mivel a hívás nem releváns számunkra.",
+        "summary": "A hívás a társadalomtudományok és humán tudományok infrastrukturális fejlesztésére vonatkozik, nem technológiai projektekre."
+      },
+      "consortium": "required",
       "first_seen": "2026-10-12T05:47:35.936636Z",
       "content_hash": "aa2d86695031"
     },
@@ -40647,8 +41049,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 50,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "A pályázat nem kifejezetten technológiai fejlesztésekre vonatkozik, így a humanoid fej vagy az ETHEA társaság nem illeszkedik a célokhoz. A kutatási szint eléréséhez szükséges támogatás nem a mi profilunknak megfelelően van megfogalmazva.",
+        "entity": "nincs megfelelő entitás, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket céloz meg.",
+          "A pályázat nem a mi szakterületünkre vonatkozik.",
+          "Nincs lehetőségünk a pályázat keretein belül való részvételre."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat kutatási támogatást nyújt egyetemi oktatók számára, hogy befejezzék a már előrehaladott kutatási projektjeiket."
+      },
+      "consortium": "solo",
       "first_seen": "2026-10-12T05:47:35.936922Z",
       "content_hash": "5f7a9eb57af7"
     },
@@ -40690,8 +41109,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja a humán tudományok és társadalomtudományok kutatásának erősítése, ami nem illeszkedik a humanoid robotok és társas AI fejlesztéséhez. A projektötletünk, amely a humán-humanoid interakcióra összpontosít, nem talál relevanciát a pályázat keretein belül.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztésekre vonatkozik.",
+          "Nincs releváns kapcsolat a pályázat célja és a projektünk között.",
+          "A pályázat nem invitál technológiai partnereket."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a humán tudományok és társadalomtudományok kutatásának támogatására irányul."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:47:35.936979Z",
       "content_hash": "3d477041eea5"
     },
@@ -42739,7 +43175,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-12-01",
+      "deadline": "2027-04-01",
       "call_budget": 600000.0,
       "contribution_min": null,
       "contribution_max": 60000.0,
@@ -42767,25 +43203,29 @@
       "interest_for": [],
       "ai": {
         "applicable": false,
-        "ai_score": 20,
-        "confidence": 50,
+        "ai_score": 30,
+        "confidence": 60,
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "solo",
-        "angle": "A humanoid fejlesztésünk és az ETHEA társasági AI platformunk nem illeszkedik a városi mobilitásra vonatkozó témákhoz, mint például a közlekedés, városi logisztika vagy mobilitási adatok kezelése.",
-        "entity": "PBN Germany GmbH, mivel a pályázat kifejezetten KKV-k számára készült.",
-        "partners": [],
-        "risks": [
-          "A pályázat nem a mi technológiai területünkre összpontosít.",
-          "A pályázat nem igényel partnerséget, így nem tudunk együttműködni másokkal.",
-          "A pályázat célja nem illeszkedik a humanoid robotok fejlesztéséhez."
+        "angle": "A humanoid fej és az ETHEA társasági platformunk nem illeszkedik a városi mobilitás bővítésére irányuló célokhoz, mivel a felhívás a közlekedés és az egészségügy területén keres innovatív megoldásokat.",
+        "entity": "PBN Germany GmbH, mivel a felhívás kifejezetten a kis- és középvállalkozások számára készült.",
+        "partners": [
+          "városi önkormányzatok",
+          "szállítási szolgáltatók",
+          "egészségügyi intézmények"
         ],
-        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
-        "summary": "A pályázat célja a KKV-k piaci bővítése és innovatív megoldások tesztelése a városi mobilitás területén."
+        "risks": [
+          "a felhívás nem a humanoid robotok vagy AI fejlesztésére összpontosít",
+          "a pályázat egyedülálló pályázók számára van fenntartva",
+          "a verseny erős, mivel sok SME pályázik"
+        ],
+        "next_step": "Ellenőrizni kell, hogy a PBN Germany GmbH rendelkezik-e PIC számmal a pályázathoz.",
+        "summary": "A felhívás célja a városi mobilitás bővítése innovatív megoldások támogatásával."
       },
       "consortium": "solo",
       "first_seen": "2026-10-12T05:48:28.613114Z",
-      "content_hash": "991314acae24"
+      "content_hash": "d3cb06f5084d"
     },
     {
       "id": "found:0448b9f8bf",
@@ -43334,7 +43774,28 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 60,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk a humán-humanoid interakció intelligencia platformunk (ETHEA) és a szociális humanoid fej fejlesztésére összpontosítana, amely segíthet az egészségügyi ellátás új formáinak kidolgozásában, különösen onkológiai környezetben.",
+        "entity": "PBN Association HU non-profit, mivel a pályázat 100%-os támogatást kínál és a non-profit szervezetek számára kedvezőbb lehetőségeket biztosít.",
+        "partners": [
+          "egészségügyi intézmények",
+          "kutatóintézetek",
+          "technológiai fejlesztő cégek"
+        ],
+        "risks": [
+          "a pályázat nem kifejezetten technológiai fejlesztéseket céloz meg",
+          "a verseny erős lehet a hasonló projektekkel",
+          "a pályázati feltételek nem biztos, hogy kedveznek a humanoid robotikának"
+        ],
+        "next_step": "Olvassuk el a pályázati útmutatót és a kapcsolódó dokumentumokat, hogy jobban megértsük a pályázati lehetőségeket.",
+        "summary": "A pályázat új egészségügyi ellátási formák fejlesztését támogatja."
+      },
       "consortium": "solo",
       "first_seen": "2026-10-12T05:48:33.689901Z",
       "content_hash": "303694c055e3"
@@ -43458,7 +43919,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-11-30",
+      "deadline": null,
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": null,
@@ -43491,28 +43952,24 @@
       "ai": {
         "applicable": false,
         "ai_score": 20,
-        "confidence": 30,
+        "confidence": 40,
         "is_open_call": true,
         "tech_explicit": false,
-        "consortium": "optional",
-        "angle": "A projektötletünk a generatív mesterséges intelligencia társadalmi hatásainak vizsgálatára összpontosítana, különös figyelmet fordítva a humanoid robotok és társas AI alkalmazásaira az egészségügyben, például onkológiai környezetben. Az ETHEA platformunk és a humanoid fejünk fejlesztése révén hozzájárulhatnánk a technológiai és társadalmi kihívások megértéséhez.",
-        "entity": "Pannon Business Network Association, mivel a non-profit státuszunk lehetővé teszi a 100%-os finanszírozást.",
-        "partners": [
-          "egyetemi kutatócsoportok",
-          "szociológiai intézetek",
-          "filozófiai tanszékek"
-        ],
+        "consortium": "required",
+        "angle": "A pályázat a generatív mesterséges intelligencia társadalmi és kulturális hatásait vizsgálja, ami nem illeszkedik a humanoid fej vagy az ETHEA társaságunk által fejlesztett megoldások közvetlen alkalmazásához. A projektünk inkább technológiai fejlesztésre összpontosít, nem pedig társadalomtudományi kutatásra.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
         "risks": [
-          "a pályázat nem technológiai fejlesztést támogat",
-          "a kutatás vezetése a társadalomtudományok területén kell, hogy legyen",
-          "a pályázat célja nem illeszkedik a mi technológiai fókuszunkhoz"
+          "A pályázat nem technológiai fejlesztéseket támogat, így nem releváns számunkra.",
+          "A pályázat célja a társadalomtudományi kutatások elősegítése, nem pedig a technológiai innovációk.",
+          "Nincs lehetőségünk a pályázat keretein belül versenyezni."
         ],
-        "next_step": "Olvassuk el a DLR Projektträger honlapján a pályázati útmutatót, hogy pontosan megértsük a követelményeket.",
-        "summary": "A pályázat a generatív mesterséges intelligencia társadalmi és kulturális hatásainak kutatását támogatja."
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a generatív mesterséges intelligencia társadalmi és kulturális hatásainak kutatására vonatkozik."
       },
       "consortium": "optional",
       "first_seen": "2026-10-12T05:48:35.742889Z",
-      "content_hash": "97ba53adbc89"
+      "content_hash": "68dc1f8ebd45"
     },
     {
       "id": "found:1277456d5c",
@@ -44163,8 +44620,29 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk az ETHEA platform oktatási alkalmazására összpontosítana, amely a MINT területek iránti érdeklődést növelheti. A humanoid fejünk és a társas AI platformunk segíthet a diákok motiválásában és a tanulás élményeinek gazdagításában.",
+        "entity": "PBN Germany GmbH, mivel a németországi alapítványokhoz való hozzáférés és a 100%-os finanszírozás érdekében a for-profit entitásunk a legmegfelelőbb.",
+        "partners": [
+          "oktatási intézmények",
+          "technológiai cégek",
+          "helyi önkormányzatok"
+        ],
+        "risks": [
+          "a pályázat nem kifejezetten technológiai fejlesztéseket céloz",
+          "a projekt célcsoportja nem illeszkedik a humanoid robotok alkalmazásához",
+          "a pályázati feltételek nem biztosítanak elegendő rugalmasságot a technológiai innovációk számára"
+        ],
+        "next_step": "Olvassuk el a pályázati útmutatót és a gyakran ismételt kérdéseket a VDI/VDE-IT weboldalán, hogy tisztázzuk a pályázati feltételeket.",
+        "summary": "A pályázat a MINT tanulmányok orientációját és támogatását célzó projekteket finanszíroz."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:48:40.449476Z",
       "content_hash": "d4b2c9330af6"
     },
@@ -44270,8 +44748,30 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 60,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk a humanoid fej és az ETHEA társalgó platform fejlesztésére összpontosítana, amely a Berlinben tervezett reallabor keretein belül valós idejű interakciókat tesztelne különböző alkalmazásokban, például az egészségügyben vagy az oktatásban.",
+        "entity": "PBN Germany GmbH, mivel a németországi piacon való jelenlétünk és a technológiai fejlesztéseink révén relevánsak vagyunk.",
+        "partners": [
+          "egyetemi kutatóintézetek",
+          "egészségügyi szolgáltatók",
+          "technológiai startupok",
+          "helyi önkormányzatok"
+        ],
+        "risks": [
+          "a pályázat nem kifejezetten technológiai fejlesztésekre vonatkozik",
+          "a pályázati feltételek nem egyértelműek",
+          "a verseny erős lehet a helyi szereplők között"
+        ],
+        "next_step": "Kapcsolatba lépni a VDI/VDE Innovation + Technik GmbH-val a pályázati feltételek tisztázása érdekében.",
+        "summary": "A pályázat célja gazdaságorientált reallaborok támogatása, amelyek komplex technikai és nem technikai megoldásokat tesztelnek."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:48:40.449694Z",
       "content_hash": "fe5ded95f204"
     },
@@ -44378,8 +44878,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 50,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A hívás a kutatási adatok kezelésére összpontosít, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "PBN Germany GmbH, mivel a hívás német alapú és a for-profit entitásunk a legmegfelelőbb.",
+        "partners": [],
+        "risks": [
+          "A hívás nem a mi technológiai területünkre vonatkozik.",
+          "Nincs konkrét lehetőség a humanoid robotok vagy AI fejlesztésére.",
+          "A pályázat nem igényel technológiai partnereket."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a hívás nem releváns számunkra.",
+        "summary": "A hívás a kutatási adatok kezelésének támogatására irányul a felsőoktatási intézményekben."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:48:40.449903Z",
       "content_hash": "be31d9c872fb"
     },
@@ -44726,8 +45243,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat a faépítkezésre összpontosít, ami nem kapcsolódik a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "partners": [],
+        "risks": [
+          "A pályázat témája nem kapcsolódik a robotikai és AI fejlesztésekhez.",
+          "Nincs lehetőségünk releváns projektet benyújtani.",
+          "A pályázat célja nem illeszkedik a kutatási irányainkhoz."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a kommunális faépítkezés támogatására irányul."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:48:40.450459Z",
       "content_hash": "4d47b2f22809"
     },
@@ -46380,8 +46914,30 @@
         "⚠ defence"
       ],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 60,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk az ETHEA társalgó AI platformunkat alkalmazná az Északi-sarkvidéki ökoszisztémák védelmére és a klímaváltozás hatásainak kezelésére, különös figyelmet fordítva a fenntartható gazdasági tevékenységekre, mint például a halászat és az aquakultúra.",
+        "entity": "Pannon Business Network Association, mivel a pályázat 100%-os támogatást kínál, és a non-profit státuszunk előnyös lehet.",
+        "partners": [
+          "környezetvédelmi szervezetek",
+          "kutatóintézetek",
+          "helyi közösségek",
+          "szakmai szövetségek"
+        ],
+        "risks": [
+          "a pályázat nem közvetlenül a technológiai fejlesztésekre összpontosít",
+          "a verseny erős lehet a környezetvédelmi projekteknél",
+          "a pályázati feltételek nem biztos, hogy kedveznek a robotikai alkalmazásoknak"
+        ],
+        "next_step": "Olvassuk el a pályázati útmutatót, hogy pontosan megértsük a benyújtási követelményeket és a célokat.",
+        "summary": "A pályázat célja az Északi-sarkvidéki ökoszisztémák védelme és a klímaváltozás hatásainak kezelése."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-12T05:48:52.330577Z",
       "content_hash": "95b4e154fe86"
     },
@@ -46520,7 +47076,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-11-30",
+      "deadline": null,
       "call_budget": 69030000.0,
       "contribution_min": null,
       "contribution_max": null,
@@ -46551,23 +47107,24 @@
       "ai": {
         "applicable": false,
         "ai_score": 20,
-        "confidence": 50,
+        "confidence": 40,
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A humanoid robot fejlesztése és az ETHEA társalgó AI platformunk nem illeszkedik a kibervédelem és a formális módszerek területére, így nem tudunk releváns projektötlettel előállni a pályázathoz.",
-        "entity": "PBN Germany GmbH, mivel a pályázat for-profit szervezeteket is fogad, de a projekt nem illeszkedik a profilunkba.",
+        "angle": "A humanoid robot fejlesztése és a társas AI platformunk nem illeszkedik a kibervédelem és a formális módszerek területéhez, így nem tudunk releváns projektötlettel előállni a pályázathoz.",
+        "entity": "PBN Germany GmbH, mivel a pályázat for-profit szervezeteket is fogad.",
         "partners": [],
         "risks": [
-          "A pályázat nem a mi szakterületünkre vonatkozik, így nem tudunk releváns partnereket találni.",
-          "A pályázat célja nem kapcsolódik a humanoid robotokhoz vagy a társalgó AI-hoz."
+          "A pályázat nem a mi szakterületünkre vonatkozik, így nem tudunk releváns projektet benyújtani.",
+          "A pályázat célja a kibervédelem, ami nem kapcsolódik a humanoid robotokhoz.",
+          "Nincs elegendő tapasztalatunk a formális módszerek és a kibervédelem területén."
         ],
         "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
-        "summary": "A pályázat a kibervédelem és a formális módszerek fejlesztésére vonatkozik, különösen AI-alapú megoldásokkal."
+        "summary": "A pályázat célja a kibervédelmi rendszerek fejlesztése és ellenőrzése AI segítségével."
       },
       "consortium": "optional",
       "first_seen": "2026-10-12T05:48:54.806394Z",
-      "content_hash": "cb731a0b8ca6"
+      "content_hash": "ca5bd0f2bb66"
     },
     {
       "id": "found:bdd8a7bcd6",
@@ -46581,7 +47138,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-11-30",
+      "deadline": null,
       "call_budget": 58500000.0,
       "contribution_min": null,
       "contribution_max": null,
@@ -46610,23 +47167,24 @@
       "ai": {
         "applicable": false,
         "ai_score": 30,
-        "confidence": 50,
+        "confidence": 40,
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A humanoid fejlesztésünk és az ETHEA társalgó platformunk nem illeszkedik közvetlenül a felhívás célkitűzéseihez, amelyek az AI ügynökök biztonságos koordinálására összpontosítanak. A társalgó AI platformunk nem felel meg a felhívás technológiai követelményeinek.",
-        "entity": "PBN Germany GmbH, de a felhívás nem releváns számunkra.",
+        "angle": "A humanoid fejlesztésünk és az ETHEA társalgó platformunk nem illeszkedik a felhívás célkitűzéseihez, mivel a pályázat nem kifejezetten a robotika vagy az AI technológiai fejlesztésére vonatkozik.",
+        "entity": "PBN Germany GmbH, mivel a pályázat nem non-profit orientált.",
         "partners": [],
         "risks": [
-          "A felhívás nem a mi technológiai területünkre vonatkozik.",
-          "A pályázatunk nem lenne versenyképes a megcélzott kutatási területekkel szemben."
+          "A pályázat nem technológiai fejlesztésekre összpontosít, így nem releváns számunkra.",
+          "A pályázat célja nem illeszkedik a humanoid robotokhoz vagy társalgó AI-hoz.",
+          "A pályázat nem kínál lehetőséget a technológiai pilot projektek számára."
         ],
-        "next_step": "Nincs konkrét lépés, mivel a felhívás nem releváns számunkra.",
-        "summary": "A felhívás az AI ügynökök biztonságos koordinálására összpontosít a digitális és fizikai világokban."
+        "next_step": "Nincs konkrét lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A felhívás célja az AI ügynökök biztonságos koordinálásának és ellenőrzésének fejlesztése."
       },
       "consortium": "optional",
       "first_seen": "2026-10-12T05:48:54.806629Z",
-      "content_hash": "f7e418d7b56b"
+      "content_hash": "7a0b6e64643d"
     },
     {
       "id": "found:992b5e9e6f",
@@ -47961,8 +48519,29 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk a demokratikus értékek kreatív és konstruktív megközelítésére összpontosítana, ahol a humanoid fej és az ETHEA társaság AI platformja segíthetne a fiatalok számára a demokratikus elvek megértésében és tapasztalásában, például interaktív művészeti projektek keretében.",
+        "entity": "Pannon Business Network Association, mivel a non-profit státusz segíthet a pályázat elnyerésében.",
+        "partners": [
+          "ifjúsági szervezetek",
+          "művészeti csoportok",
+          "oktatási intézmények"
+        ],
+        "risks": [
+          "a pályázat nem technológiai fejlesztéseket támogat",
+          "a célcsoport nem illeszkedik a humanoid robotok használatához",
+          "a pályázati feltételek nem biztosítanak elegendő rugalmasságot"
+        ],
+        "next_step": "Olvassuk el a Baden-Württemberg Stiftung honlapján található részletes pályázati útmutatót.",
+        "summary": "A pályázat célja, hogy fiatalok demokratikus értékekkel kapcsolatos kreatív projekteket támogasson."
+      },
+      "consortium": "optional",
       "first_seen": "2026-10-19T05:39:04.910527Z",
       "content_hash": "6a375335cc9c"
     },
@@ -48884,7 +49463,29 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
+      "ai": {
+        "applicable": true,
+        "ai_score": 85,
+        "confidence": 80,
+        "is_open_call": true,
+        "tech_explicit": true,
+        "consortium": "required",
+        "angle": "A projektötletünk az ETHEA platform klinikai validálására összpontosít, amely a humán-humanoid interakciót célozza meg az onkológiai ellátásban, lehetővé téve a digitális és AI-alapú orvosi technológiák piaci bevezetését.",
+        "entity": "PBN Germany GmbH, mivel a projekt keretében kereskedelmi céget kell vezetni, és a német jogi forma biztosítja a 100%-os finanszírozást.",
+        "partners": [
+          "kórházak",
+          "egyetemek",
+          "orvosi technológiai cégek",
+          "szabályozó hatóságok"
+        ],
+        "risks": [
+          "a klinikai validálás költségei",
+          "a projekt időkerete",
+          "a megfelelő partnerek megtalálása"
+        ],
+        "next_step": "Regisztráljunk a EIT Health alkalmazási platformján, hogy részt vehessünk a következő információs ülésen október 28-án.",
+        "summary": "A pályázat célja innovatív digitális és AI-alapú orvosi technológiák klinikai validálásának támogatása."
+      },
       "consortium": "required",
       "first_seen": "2026-10-19T05:40:16.131289Z",
       "content_hash": "ebe608d8d3dc"
@@ -50674,7 +51275,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-11-30",
+      "deadline": null,
       "call_budget": 800000.0,
       "contribution_min": null,
       "contribution_max": 60000.0,
@@ -50703,20 +51304,20 @@
       "ai": {
         "applicable": false,
         "ai_score": 0,
-        "confidence": 20,
+        "confidence": 30,
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A pályázat nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társadalmi kísérő AI platformokhoz, így a mi projektjeink nem illeszkednek a felhívás célkitűzéseihez.",
-        "entity": "Nincs megfelelő entitás, amely pályázhatna, mivel a felhívás nem releváns számunkra.",
+        "angle": "Ez a pályázat a megújuló energiaforrásokkal kapcsolatos innovációkra összpontosít, és nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, amelyeket fejlesztünk.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem releváns számunkra.",
         "partners": [],
         "risks": [],
         "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
-        "summary": "A pályázat a tiszta energiaellátási láncok innovációját célozza meg, különösen a tengeri szélenergiával, a napenergiával és az energiahálózatokkal kapcsolatos megoldásokra."
+        "summary": "A pályázat a megújuló energiaforrásokkal kapcsolatos innovációkat támogatja, beleértve a szél- és napenergiát, valamint az energiahálózatokat."
       },
       "consortium": "optional",
       "first_seen": "2026-11-02T06:47:51.458125Z",
-      "content_hash": "2dac39769b6e"
+      "content_hash": "42de5073fdb7"
     },
     {
       "id": "found:926f9bc05a",
@@ -50756,8 +51357,25 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A hívás a nemek közötti különbségek vizsgálatára összpontosít a betegségek mechanizmusában, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "Nincs megfelelő entitás, mivel a hívás nem illeszkedik a technológiai fejlesztéseinkhez.",
+        "partners": [],
+        "risks": [
+          "A hívás nem a mi szakterületünkre vonatkozik.",
+          "Nincs lehetőségünk releváns projektet benyújtani.",
+          "A hívás célja nem illeszkedik a humanoid robotokhoz."
+        ],
+        "next_step": "Nincs további lépés, mivel a hívás nem releváns számunkra.",
+        "summary": "A hívás a nemek közötti különbségek vizsgálatára irányul a preklinikai kutatásban."
+      },
+      "consortium": "required",
       "first_seen": "2026-11-02T06:48:02.687163Z",
       "content_hash": "1bb0a3dcd9ba"
     },
@@ -50902,20 +51520,20 @@
       "tags": [
         "EU"
       ],
-      "summary": "Activity Kick-Start Opening date 30-11-2026 Closing date 04-02-2027 Webinar 25 November 2026 - 11:00 - 12:00 CET Register The Opportunity Tourism is one of Europe's most important economic sectors, contributing significantly to employment, regional development and economic growth. Following the reco",
+      "summary": "ESA-STAR REFERENCE 5-50212 Activity Kick-Start Opening date 30-11-2026 Closing date 04-02-2027 The Opportunity Tourism is one of Europe's most important economic sectors, contributing significantly to employment, regional development and economic growth. Following the recovery of international trave",
       "country": "EU",
-      "fit_score": 2,
+      "fit_score": 4,
       "fit_verdict": "",
       "fit_theme": "",
       "fit_theme_label": "",
       "fit_breakdown": {
         "theme": 0,
-        "packs": 2,
+        "packs": 4,
         "instrument": 0,
         "conditions": 0,
         "penalty": 0
       },
-      "interest_score": 2.0,
+      "interest_score": 4.0,
       "interest_hits": [],
       "interest_for": [],
       "ai": {
@@ -50966,7 +51584,7 @@
       "tags": [
         "EU"
       ],
-      "summary": "ESA-STAR REFERENCE 4-40034 Opportunity Call for Proposals (Non-Competitive) Activity Proof-of-concept, Pilot Projects Opening date 06-11-2026 Closing date 06-01-2027 Webinar 04 November 2026 - 11:00 - 12:00 CET Register The opportunity This is one of three sub-calls under the Arctic Region Call for ",
+      "summary": "ESA-STAR REFERENCE 4-40057 Opportunity Call for Proposals (Non-Competitive) Activity Proof-of-concept, Pilot Projects, Enabling Study Opening date 06-11-2026 Closing date 06-01-2027 The opportunity This is one of three sub-calls under the Arctic Region Call for Proposals , supporting European space-",
       "country": "EU",
       "fit_score": 5,
       "fit_verdict": "",
@@ -52332,8 +52950,24 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": false,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "A hívás nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI fejlesztéséhez, így nem tudunk releváns projektötlettel pályázni.",
+        "entity": "Nincs megfelelő entitás, amely pályázhatna.",
+        "partners": [],
+        "risks": [
+          "A hívás nem technológiai fejlesztéseket céloz meg.",
+          "Nincs konkrét pályázati lehetőség a számunkra."
+        ],
+        "next_step": "Figyelni kell a jövőbeli pályázati lehetőségeket, amelyek jobban illeszkednek a profilunkhoz.",
+        "summary": "A hívás nem tartalmaz konkrét pályázati lehetőséget a technológiai fejlesztések számára."
+      },
+      "consortium": "solo",
       "first_seen": "2026-11-09T06:47:40.144849Z",
       "content_hash": "b98588cdd89c"
     },
@@ -52409,7 +53043,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-09",
       "call_budget": 103545000.0,
       "contribution_min": null,
       "contribution_max": null,
@@ -52442,19 +53076,24 @@
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A humanoid robot head vagy az ETHEA társalgó platform fejlesztése nem illeszkedik a robotok dexteritásának standardizálására és benchmarkingjára irányuló célokhoz, mivel a felhívás a robotok hardveres és szoftveres interoperabilitására összpontosít.",
-        "entity": "PBN Germany GmbH, mivel a felhívás nem támogatja a technológiai fejlesztéseket, így nem releváns számunkra.",
-        "partners": [],
-        "risks": [
-          "A felhívás nem a mi technológiai területünkre vonatkozik.",
-          "Nincs releváns projektötlet, amely megfelelne a felhívás céljainak."
+        "angle": "A humanoid robot head vagy az ETHEA társalgó platformunk nem illeszkedik közvetlenül a robotok dexteritásának standardizálására és benchmarkingjára irányuló célokhoz, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "PBN Germany GmbH, mivel a pályázat for-profit entitások számára is nyitott.",
+        "partners": [
+          "robotikai fejlesztők",
+          "szabványosító szervezetek",
+          "kutatócsoportok"
         ],
-        "next_step": "Nincs további lépés, mivel a felhívás nem releváns számunkra.",
-        "summary": "A felhívás a robotok dexteritásának standardizálására és benchmarkingjára irányul, különös figyelmet fordítva a tapintási adatokra."
+        "risks": [
+          "a pályázat nem technológiai fejlesztést céloz meg",
+          "nincs közvetlen kapcsolat a humanoid robotokkal",
+          "a pályázat célja nem illeszkedik a mi termékeinkhez"
+        ],
+        "next_step": "Olvassuk el a pályázati felhívást, hogy tisztázzuk a technológiai illeszkedést.",
+        "summary": "A pályázat a robotok dexteritásának standardizálására és benchmarkingjára irányul."
       },
       "consortium": "optional",
       "first_seen": "2026-11-09T06:49:15.819513Z",
-      "content_hash": "b20a146b6615"
+      "content_hash": "73dbc8a6ca7c"
     },
     {
       "id": "found:40eff25008",
@@ -53154,12 +53793,12 @@
       "source": "portal",
       "programme": "I3",
       "call_id": "",
-      "call_title": "First Open Call",
+      "call_title": "FARM360TECH Open Call for Innovative Agritech SMEs",
       "status": "Open",
       "action_type": "",
       "deadline_model": "single-stage",
-      "opening_date": "2026-11-12",
-      "deadline": "2027-01-18",
+      "opening_date": "2026-11-17",
+      "deadline": "2027-01-29",
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": null,
@@ -53188,7 +53827,7 @@
       "ai": {},
       "consortium": "",
       "first_seen": "2026-11-16T06:56:44.523490Z",
-      "content_hash": "414f59f23ef1"
+      "content_hash": "6b0b6ac4a18e"
     },
     {
       "id": "found:918948b66f",
@@ -53474,8 +54113,29 @@
       "interest_score": 0.0,
       "interest_hits": [],
       "interest_for": [],
-      "ai": {},
-      "consortium": "",
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk a szociális humanoid robot fej és az ETHEA társaság AI platform fejlesztésére összpontosítana, amely segíthetne a sclerosis multiplexben szenvedő betegek támogatásában, de a felhívás nem kifejezetten technológiai fejlesztéseket céloz meg.",
+        "entity": "Pannon Business Network Association, mivel non-profitként 100%-os támogatási arányra vagyunk jogosultak.",
+        "partners": [
+          "egészségügyi intézmények",
+          "szakmai szervezetek",
+          "támogató alapítványok"
+        ],
+        "risks": [
+          "a felhívás nem kifejezetten technológiai projekteket céloz",
+          "a pályázati feltételek nem világosak",
+          "a versenytársak erősebb kapcsolatokkal rendelkezhetnek"
+        ],
+        "next_step": "Kérdezzük meg a Hertie-Stiftungot a pályázati feltételekről és a technológiai projektek lehetőségeiről.",
+        "summary": "A felhívás a sclerosis multiplexben szenvedő betegek támogatására irányuló programokat finanszíroz."
+      },
+      "consortium": "optional",
       "first_seen": "2026-11-16T06:57:23.542955Z",
       "content_hash": "c086c0281b2c"
     },
@@ -54422,7 +55082,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-12-01",
+      "deadline": "2027-08-31",
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": 500000.0,
@@ -54460,25 +55120,24 @@
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A humanoid robot fejlesztése és az ETHEA társalgási platformunk alkalmazása az építőiparban és a logisztikában nem illeszkedik közvetlenül a pályázat célkitűzéseihez, mivel a fókusz a robotikai innovációs laborok létrehozására irányul, nem pedig a társalgási AI-ra.",
+        "angle": "A humanoid robot fejlesztése és az ETHEA társalgó platformunk alkalmazása az építőiparban vagy a logisztikában nem illeszkedik a pályázat célkitűzéseihez, amelyek a mesterséges intelligencia alapú robotika innovációs laboratóriumainak létrehozására összpontosítanak.",
         "entity": "PBN Germany GmbH, mivel a pályázat németországi alapú és a for-profit entitásunk a legmegfelelőbb.",
         "partners": [
           "építőipari cégek",
           "logisztikai vállalatok",
-          "kutatóintézetek",
-          "egyetemek"
+          "kutatóintézetek"
         ],
         "risks": [
-          "a pályázat nem közvetlenül a társalgási AI-ra összpontosít",
+          "a pályázat nem kifejezetten a humanoid robotok fejlesztésére összpontosít",
           "a verseny erős a már meglévő konzorciumok miatt",
-          "a pályázati feltételek nem biztosítanak elegendő rugalmasságot a technológiai fejlesztéshez"
+          "a pályázat célja nem illeszkedik a mi projektünkhöz"
         ],
-        "next_step": "Ellenőrizzük a pályázati feltételeket és a potenciális partnereket, hogy megértsük, van-e lehetőség a részvételre.",
-        "summary": "A pályázat célja innovációs laborok létrehozása, ahol a tudomány és az ipar közösen fejleszti és teszteli a mesterséges intelligenciával támogatott robotikát."
+        "next_step": "Olvassuk el a pályázati feltételeket részletesebben, hogy megerősítsük a projektünk illeszkedését.",
+        "summary": "A pályázat célja innovációs laboratóriumok létrehozása, ahol a tudomány és az ipar közösen fejleszti és teszteli a mesterséges intelligencia alapú robotikát."
       },
       "consortium": "optional",
       "first_seen": "2026-11-23T06:52:49.856916Z",
-      "content_hash": "99c9c7dfd823"
+      "content_hash": "f107146224da"
     },
     {
       "id": "found:7dedaf1265",
@@ -56303,7 +56962,7 @@
       "action_type": "",
       "deadline_model": "",
       "opening_date": null,
-      "deadline": "2026-12-03",
+      "deadline": "2027-01-12",
       "call_budget": null,
       "contribution_min": null,
       "contribution_max": 250000.0,
@@ -56336,24 +56995,24 @@
         "is_open_call": true,
         "tech_explicit": false,
         "consortium": "optional",
-        "angle": "A projektötletünk az ETHEA platformunk fejlesztésére összpontosítana, amely segíthet a start-upok klinikai validálásában és a pilóták előkészítésében az egészségügyi innovációs bootcamp keretében.",
-        "entity": "Pannon Business Network Association, mivel non-profitként 100%-os támogatási arányra vagyunk jogosultak.",
+        "angle": "A projektötletünk a humán-humanoid interakciós intelligencia platformunk, az ETHEA, és a klinikai validációra összpontosító bootcamp program összekapcsolására épülne, amely segítené a startupokat az egészségügyi kihívások kezelésében. A program célja, hogy támogassa a startupok fejlődését, de nem közvetlenül a technológiai fejlesztésre összpontosít.",
+        "entity": "Pannon Business Network Association, mivel non-profitként 100%-os finanszírozási arányra vagyunk jogosultak, de a projekt nem illeszkedik a technológiai fejlesztéshez.",
         "partners": [
           "egyetemi intézmények",
-          "start-up inkubátorok",
+          "startup inkubátorok",
           "egészségügyi innovációs szervezetek"
         ],
         "risks": [
-          "a pályázat nem technológiai fejlesztést céloz meg",
-          "a verseny erős lehet a kiválasztás során",
-          "a bootcamp program megvalósításához szükséges tapasztalatok hiánya"
+          "a pályázat nem technológiai fejlesztésre vonatkozik",
+          "a verseny erős, mivel csak egy projektet támogatnak",
+          "a pályázati feltételek nem illeszkednek a profilunkhoz"
         ],
-        "next_step": "Regisztráljunk a 2026. december 3-i webináriumra, hogy többet tudjunk meg a pályázati lehetőségekről.",
-        "summary": "A pályázat célja egy start-up gyorsító bootcamp megtervezése és lebonyolítása az EIT Health keretein belül."
+        "next_step": "Olvassuk el a pályázati dokumentumot, hogy pontosan megértsük a követelményeket.",
+        "summary": "A pályázat célja egy startup gyorsító bootcamp program kidolgozása és lebonyolítása az egészségügyi innováció területén."
       },
       "consortium": "optional",
       "first_seen": "2026-11-30T06:54:28.728234Z",
-      "content_hash": "5453ae9c561b"
+      "content_hash": "2093afc75a87"
     },
     {
       "id": "found:17d5ccec39",
@@ -57252,6 +57911,1711 @@
       "consortium": "",
       "first_seen": "2026-11-30T06:55:14.755558Z",
       "content_hash": "9d74f33c12a1"
+    },
+    {
+      "id": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+      "title": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+      "source": "portal",
+      "programme": "HORIZON",
+      "call_id": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+      "call_title": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+      "status": "Open",
+      "action_type": "JU Research and Innovation Actions",
+      "deadline_model": "single-stage",
+      "opening_date": "2026-12-01",
+      "deadline": "2027-03-31",
+      "call_budget": 20000000.0,
+      "contribution_min": 1000000.0,
+      "contribution_max": 20000000.0,
+      "expected_grants": 1,
+      "funding_rate": "100%",
+      "funding_rate_note": "standard rate for HORIZON JU Research and Innovation Actions",
+      "tags": [],
+      "summary": "Objective: A new quantum design facility under the Chips JU, fully integrated with the European cloud-based semiconductor Design Platform and connected with the Quantum Pilots. A validated, interoperable suite of European quantum design tools for multiple quantum platforms, including open-source com",
+      "country": "",
+      "fit_score": 2,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 2,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 2.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {},
+      "consortium": "required",
+      "first_seen": "2026-12-07T06:52:19.690343Z",
+      "content_hash": "b888b25d8ce3"
+    },
+    {
+      "id": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+      "title": "Quantum Chips: Enabling Technologies",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+      "source": "portal",
+      "programme": "HORIZON",
+      "call_id": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+      "call_title": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+      "status": "Open",
+      "action_type": "JU Research and Innovation Actions",
+      "deadline_model": "single-stage",
+      "opening_date": "2026-12-01",
+      "deadline": "2027-03-31",
+      "call_budget": 30000000.0,
+      "contribution_min": 1000000.0,
+      "contribution_max": 10000000.0,
+      "expected_grants": 4,
+      "funding_rate": "100%",
+      "funding_rate_note": "standard rate for HORIZON JU Research and Innovation Actions",
+      "tags": [],
+      "summary": "Expected Outcome: Projects are encouraged to demonstrate: Platform-agnostic usability of enabling subsystems across at least two quantum platforms, with documented interfaces to foundries or pilot lines. Miniaturisation and subsystem assembling enabling higher-scale quantum systems via co-packaging,",
+      "country": "",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {},
+      "consortium": "required",
+      "first_seen": "2026-12-07T06:52:19.690473Z",
+      "content_hash": "730079bcb465"
+    },
+    {
+      "id": "HORIZON-JU-EUROHPC-2026-AIFSW-15",
+      "title": "Development of the Artificial Intelligence Factories software stack",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-AIFSW-15",
+      "source": "portal",
+      "programme": "HORIZON",
+      "call_id": "HORIZON-JU-EUROHPC-2026-AIFSW-15",
+      "call_title": "Development of the Artificial Intelligence Factories software stack",
+      "status": "Open",
+      "action_type": "JU Research and Innovation Actions",
+      "deadline_model": "single-stage",
+      "opening_date": "2026-12-02",
+      "deadline": "2027-04-06",
+      "call_budget": 20000000.0,
+      "contribution_min": 5000000.0,
+      "contribution_max": 20000000.0,
+      "expected_grants": 1,
+      "funding_rate": "100%",
+      "funding_rate_note": "standard rate for HORIZON JU Research and Innovation Actions",
+      "tags": [
+        "AI",
+        "HPC",
+        "Software stack"
+      ],
+      "summary": "Expected Outcome: The Action will result in: A market-ready, robust, sovereign, open-source AI stack comprising optimised, interoperable building blocks, including AI workload orchestration, essential data management tools, security and validation frameworks, deployment mechanisms, resource manageme",
+      "country": "",
+      "fit_score": 4,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 4,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 4.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {},
+      "consortium": "required",
+      "first_seen": "2026-12-07T06:52:19.690759Z",
+      "content_hash": "46bf328aa5ba"
+    },
+    {
+      "id": "found:f0a19d79d5",
+      "title": "Extrazelluläre Vesikel",
+      "url": "https://www.bwstiftung.de/de/ausschreibung/extrazellulaere-vesikel",
+      "source": "foundation",
+      "programme": "Baden-Württemberg Stiftung — Programme",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2026-12-14",
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": 5000000.0,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "DE"
+      ],
+      "summary": "Bereich Wissenschaft & Forschung Thema Wissenschaft Typ Programm Zielgruppe Wissenschaftler:innen, Hochschulen Extrazelluläre Vesikel Kurzbeschreibung Krebs, Herz-Kreislauf-Erkrankungen, neurodegenerative Erkrankungen, Diabetes mellitus und Infektionskrankheiten zählen zu den größten gesundheitliche",
+      "country": "DE",
+      "fit_score": 2,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 2,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 2.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat a humán-humanoid interakciós technológiák fejlesztésére nem vonatkozik, így a humanoid fej és az ETHEA társalgó platform nem illeszkedik a célokhoz. A kutatás a sejtek közötti kommunikációra összpontosít, nem pedig a robotikára vagy az AI-ra.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem releváns számunkra.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket céloz meg, így a versenyképesség alacsony.",
+          "A pályázat célcsoportja nem illeszkedik a humanoid robotokhoz.",
+          "A pályázat nem invitál technológiai partnereket."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a sejtek közötti kommunikációval kapcsolatos kutatások támogatására irányul, különösen a diagnosztikai és terápiás alkalmazások terén."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:52:31.124072Z",
+      "content_hash": "f19ac7edb139"
+    },
+    {
+      "id": "found:70ab888025",
+      "title": "Postgraduate training",
+      "url": "https://wellcome.org/grant-funding/research-careers/stage-postgraduate-training",
+      "source": "foundation",
+      "programme": "Wellcome Trust — Funding schemes",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "UK"
+      ],
+      "summary": "Prepare to apply Everything you need to know to understand if you can apply, check if your research is right for Wellcome, write your application and prepare for interview. How Wellcome makes funding decisions Read about Wellcome's policies and process for making funding decisions and explore our fu",
+      "country": "UK",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "Ez a pályázat posztgraduális képzésekre vonatkozik, ami nem illeszkedik a humanoid robotok vagy társas AI fejlesztéséhez, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "Nincs megfelelő entitásunk, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztésekre vonatkozik.",
+          "Nincs releváns projektötlet, amely illeszkedne a pályázathoz."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat posztgraduális képzések támogatására vonatkozik."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:54:05.259069Z",
+      "content_hash": "9b7c8a419c15"
+    },
+    {
+      "id": "found:f44179555d",
+      "title": "CarbonSAT: Announcement of Opportunity",
+      "url": "https://docs.google.com/document/d/1qQ-8QjmsdYctnpTrR65uDzQpGZ4_fH_bcuM6kvx9qY0/edit?tab=t.0",
+      "source": "foundation",
+      "programme": "Schmidt Sciences — Open programs",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "INT"
+      ],
+      "summary": "This browser version is no longer supported. Please upgrade to a supported browser. CarbonSAT Step1 AO_December 2026_FINAL Share File Edit View Tools Help Accessibility Debug",
+      "country": "INT",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A CarbonSAT pályázat a szén-dioxid megfigyelésére és a kapcsolódó technológiákra összpontosít, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "nincs megfelelő entitás, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "partners": [],
+        "risks": [],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a szén-dioxid megfigyelésére és a kapcsolódó technológiák fejlesztésére vonatkozik."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:54:07.340095Z",
+      "content_hash": "3c6343fc1660"
+    },
+    {
+      "id": "found:059f0ac9d3",
+      "title": "Huber, Alexander / Michelsen, Claus / Schütz, Bernhard / Holzner, Mario : Mehrwert von genossenschaftlichem und öffentlichem Wohnraum",
+      "url": "https://www.boeckler.de/de/faust-detail.htm?sync_id=HBS-009541",
+      "source": "foundation",
+      "programme": "Hans-Böckler-Stiftung — Forschungsförderung",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "DE"
+      ],
+      "summary": "zurück Working Paper & Studies Eine Auswertung der Zusatzerhebungen des Mikrozensus 2018 und 2022 zur Wohnsituation der Haushalte : Mehrwert von genossenschaftlichem und öffentlichem Wohnraum Genossenschafts- und Kommunalwohnungen bieten einen Hebel, um für mehr bezahlbaren Wohnraum zu sorgen. Diese",
+      "country": "DE",
+      "fit_score": 2,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 2,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 2.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "Ez a pályázat a közösségi és állami lakhatás pénzügyi előnyeit vizsgálja, ami nem kapcsolódik a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztést céloz meg.",
+        "partners": [],
+        "risks": [],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a közösségi és állami lakhatás pénzügyi előnyeit kutatja."
+      },
+      "consortium": "solo",
+      "first_seen": "2026-12-07T06:54:15.003898Z",
+      "content_hash": "e8d53372f9d4"
+    },
+    {
+      "id": "found:4accd17e45",
+      "title": "Wohnen",
+      "url": "https://www.boeckler.de/de/wohnen.htm",
+      "source": "foundation",
+      "programme": "Hans-Böckler-Stiftung — Forschungsförderung",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "DE"
+      ],
+      "summary": "Wohnen Ergebnisse filtern Bei Klick auf diese Schaltfläche können Sie nach für Sie relevanten Beiträgen filtern. Wohnen (Thema) 81 Inhalte Sortierung: Neueste zuerst : Trends & Nachrichten Quelle: HBS Warum die Grundsicherung nicht reicht, wie sinkende Rohölpreise an den Zapfsäulen ankommen, bei wie",
+      "country": "DE",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A hívás a lakhatással kapcsolatos politikai és gazdasági kérdésekkel foglalkozik, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. A projektötleteink, mint például az ETHEA társaság vagy a humanoid fej, nem illeszkednek a hívás céljaihoz.",
+        "entity": "Nincs megfelelő entitás, mivel a hívás nem vonatkozik a technológiai fejlesztésekre.",
+        "partners": [],
+        "risks": [
+          "A hívás nem technológiai fejlesztéseket céloz meg, így nem vagyunk versenyképesek.",
+          "A hívás szövege nem tartalmaz konkrét technológiai pilotokat.",
+          "A hívás célja nem illeszkedik a kutatási irányainkhoz."
+        ],
+        "next_step": "Nincs konkrét lépés, mivel a hívás nem releváns számunkra.",
+        "summary": "A hívás a lakhatás politikai és gazdasági aspektusaira összpontosít."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:54:15.003928Z",
+      "content_hash": "a73edddf1628"
+    },
+    {
+      "id": "found:1d04157fdf",
+      "title": "Starker, Vera / Roos, Katharina : New Work in den Waldkliniken Eisenberg",
+      "url": "https://www.boeckler.de/de/faust-detail.htm?sync_id=HBS-009539",
+      "source": "foundation",
+      "programme": "Hans-Böckler-Stiftung — Forschungsförderung",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "DE"
+      ],
+      "summary": "zurück Working Paper & Studies Evidenzbasierte Begleitung einer tariflich ermöglichten Organisationsentwicklung : New Work in den Waldkliniken Eisenberg Wie lassen sich Arbeitsbedingungen im Krankenhaus verbessern? Die Waldkliniken Eisenberg verbinden einen innovativen Haustarifvertrag mit einem umf",
+      "country": "DE",
+      "fit_score": 2,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 2,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 2.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletünk a kórházi munkakörülmények javítására összpontosítana, de a humanoid fej és az ETHEA társalgó platformunk nem illeszkedik a felhívás célkitűzéseihez, amelyek inkább a munkaszervezésre és a kórházi kultúrára vonatkoznak.",
+        "entity": "Pannon Business Network Association, mivel a felhívás nonprofit szervezeteket is támogat.",
+        "partners": [
+          "kórházi vezetés",
+          "munkahelyi kultúra szakértők",
+          "szociológiai kutatócsoportok"
+        ],
+        "risks": [
+          "a felhívás nem technológiai fejlesztéseket céloz meg",
+          "a projektünk nem illeszkedik a felhívás témájához",
+          "a verseny erős lehet a helyi nonprofit szervezetek között"
+        ],
+        "next_step": "Olvassuk el a Hans-Böckler-Stiftung felhívás részleteit, hogy pontosan megértsük a célkitűzéseket.",
+        "summary": "A felhívás a kórházi munkakörülmények és a szervezeti kultúra fejlesztésére összpontosít."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:54:15.004210Z",
+      "content_hash": "132e6ba43384"
+    },
+    {
+      "id": "found:f734acbf13",
+      "title": "Arbeitsbedingungen",
+      "url": "https://www.boeckler.de/de/arbeitsbedingungen.htm",
+      "source": "foundation",
+      "programme": "Hans-Böckler-Stiftung — Forschungsförderung",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "DE"
+      ],
+      "summary": "Arbeitsbedingungen Ergebnisse filtern Bei Klick auf diese Schaltfläche können Sie nach für Sie relevanten Beiträgen filtern. Arbeitsbedingungen (Thema) 3113 Inhalte Sortierung: Neueste zuerst Mindestlohnbetrug : Kriminalität mit System Quelle: HBS Die Ausbeutung von Beschäftigten ist in manchen Bran",
+      "country": "DE",
+      "fit_score": 4,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 4,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 4.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A Hans-Böckler-Stiftung pályázat a munkakörülmények javítására összpontosít, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI fejlesztéséhez. A projektötletünk, amely a humán-humanoid interakcióra épít, nem illeszkedik a pályázat célkitűzéseihez.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket támogat, így nem releváns számunkra.",
+          "Nincs lehetőségünk a pályázat keretein belül való részvételre."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a munkakörülmények javítására irányul, különböző társadalmi és gazdasági problémákra összpontosít."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:54:15.004269Z",
+      "content_hash": "6fa0ea601dc6"
+    },
+    {
+      "id": "found:9cf1a6874e",
+      "title": "EIT Regional Innovation Booster Poland",
+      "url": "https://www.eit.europa.eu/our-activities/opportunities/eit-regional-innovation-booster-poland-open-call-202627",
+      "source": "foundation",
+      "programme": "EIT — Current opportunities (all KICs)",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": 150000.0,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "EU"
+      ],
+      "summary": "The EIT Regional Innovation Booster (RIB) Poland call is now open. It offers up to 25 mature Polish companies free online mentoring to prepare their entry into Germany, Spain or the Nordic countries. EIT RIB Poland is an online mentoring programme delivered by the European Institute of Innovation an",
+      "country": "EU",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "solo",
+        "angle": "Ez a pályázat lengyel kis- és középvállalkozások számára készült, akik már rendelkeznek egy termékkel, amelynek technológiai érettségi szintje 7 vagy annál magasabb. A mi humanoid robot fejünk és az ETHEA platformunk nem illeszkedik a pályázati feltételekhez.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem ránk vonatkozik.",
+        "partners": [],
+        "risks": [
+          "A pályázat kizárólag lengyel cégek számára elérhető.",
+          "Nincs közvetlen finanszírozás, ami nem illeszkedik a céljainkhoz.",
+          "A pályázat nem technológiai fejlesztéseket támogat."
+        ],
+        "next_step": "Nincs szükség további lépésre, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat lengyel KKV-k számára online mentorálást kínál a német, spanyol vagy nordikus piacra való belépéshez."
+      },
+      "consortium": "solo",
+      "first_seen": "2026-12-07T06:54:39.211925Z",
+      "content_hash": "8f13892f72b3"
+    },
+    {
+      "id": "found:40d7d40b46",
+      "title": "BIOECONOMY GIANTS Open Call for scaling up & piloting (OC2) – Circular bio-based value chains",
+      "url": "https://cascadefunding.eu/open-call-analysis-bioeconomy-giants-2-scaling/",
+      "source": "foundation",
+      "programme": "Cascade Funding Hub — open call analyses",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2026-12-31",
+      "call_budget": 280000.0,
+      "contribution_min": null,
+      "contribution_max": 70000.0,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "EU"
+      ],
+      "summary": "Up to €70,000 per pilot for consortia led by primary producers BIOECONOMY GIANTS is offering €280,000 in total to fund 4 collaborative pilots that scale up high-added-value bio-based products from secondary or underutilised agricultural, agri-food and forestry biomass, with primary producers at the ",
+      "country": "EU",
+      "fit_score": 2,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 2,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 2.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A felhívás a bioalapú értékláncok fejlesztésére összpontosít, amely nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "nincs megfelelő entitás, mivel a felhívás nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [],
+        "next_step": "Nincs további lépés, mivel a felhívás nem releváns számunkra.",
+        "summary": "A felhívás célja a körkörös bioalapú értékláncok skálázása és pilótaprojektek támogatása."
+      },
+      "consortium": "required",
+      "first_seen": "2026-12-07T06:54:45.644990Z",
+      "content_hash": "c77242f1d494"
+    },
+    {
+      "id": "found:c3c6210bda",
+      "title": "Cascade Funding Opportunities – December 2026",
+      "url": "https://cascadefunding.eu/cascade-funding-opportunities-december-2026/",
+      "source": "foundation",
+      "programme": "Cascade Funding Hub — open call analyses",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": 1000000.0,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "EU"
+      ],
+      "summary": "Discover 12 Cascade Funding Opportunities for your December 2026 success! Get ready to supercharge your innovative ideas with Cascade Funding , the game-changing instrument of the European Commission! December 2026 is packed with 12 funding opportunities that are tailor-made for SMEs, startups, univ",
+      "country": "EU",
+      "fit_score": 5,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 5,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 5.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": true,
+        "ai_score": 78,
+        "confidence": 70,
+        "is_open_call": true,
+        "tech_explicit": true,
+        "consortium": "optional",
+        "angle": "A projektünk célja, hogy az ETHEA platformot és az ETHEA Face humanoid fejet alkalmazzuk az egészségügyi digitális megoldások fejlesztésében, különös figyelmet fordítva a rákos betegek támogatására. A projekt keretében a humanoid robot fej interakciós képességeit valós környezetben tesztelnénk, hogy javítsuk a betegek élményét és a gondozás minőségét.",
+        "entity": "PBN Association HU non-profit, mivel a pályázat 100%-os finanszírozást kínál és a non-profit státuszunk előnyös lehet.",
+        "partners": [
+          "egyetemi kutatóintézetek",
+          "egészségügyi szolgáltatók",
+          "digitális egészségügyi startupok"
+        ],
+        "risks": [
+          "a pályázat versenyképessége a hasonló projektekkel szemben",
+          "a partneri együttműködés megszervezése",
+          "a pályázati határidők betartása"
+        ],
+        "next_step": "Kérdezzük meg a pályázat részleteit a pályázati portálon, hogy tisztázzuk a benyújtási határidőt és a szükséges dokumentációt.",
+        "summary": "A pályázat célja digitális egészségügyi projektek támogatása, amelyek javítják az egészségügyi ellátás hozzáférhetőségét és minőségét."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:54:45.645096Z",
+      "content_hash": "8547d6095fa1"
+    },
+    {
+      "id": "found:f7d1be12e7",
+      "title": "BMFTR Richtlinie zur Förderung von Projekten zum Thema frühe klinische Studien zu postinfektiösen Erkrankungen – Nationale Dekade gegen Postinfektiöse Erkrankungen Mehr erfahren",
+      "url": "https://projekttraeger.dlr.de/de/foerderung/foerderangebote-und-programme/fruehe-klinische-studien-zu-postinfektioesen-erkrankungen",
+      "source": "foundation",
+      "programme": "DLR Projektträger — Förderangebote und Programme",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2027-02-25",
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "DE"
+      ],
+      "summary": "Richtlinie zur Förderung von Projekten zum Thema frühe klinische Studien zu postinfektiösen Erkrankungen – Nationale Dekade gegen Postinfektiöse Erkrankungen Zur Übersicht Es werden wissenschaftsinitiierte frühe klinische Studien im Bereich PAIS bis Phase II nach internationalen Standards gefördert.",
+      "country": "DE",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 30,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A projektötletünk nem illeszkedik a pályázat célkitűzéseihez, mivel a hívás a klinikai kutatásokra összpontosít, nem pedig a humanoid robotok vagy társas AI fejlesztésére.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem technológiai fejlesztéseket támogat.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem a technológiai fejlesztésekre összpontosít.",
+          "Nincs releváns tapasztalatunk a klinikai kutatások terén.",
+          "A pályázat célja nem illeszkedik a mi projektjeinkhez."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a postinfekciós betegségekkel kapcsolatos korai klinikai kutatások támogatására irányul."
+      },
+      "consortium": "required",
+      "first_seen": "2026-12-07T06:54:55.509789Z",
+      "content_hash": "fe77e2231d3e"
+    },
+    {
+      "id": "found:6b6f0dbb88",
+      "title": "BMFTR Richtlinie zur Förderung von Projekten zum Thema „Zell- und Gentherapie für die personalisierte Medizin“ innerhalb der Europäischen Partnerschaft für Personalisierte Medizin Mehr erfahren",
+      "url": "https://projekttraeger.dlr.de/de/foerderung/foerderangebote-und-programme/zell-und-gentherapie-fuer-die-personalisierte-medizin",
+      "source": "foundation",
+      "programme": "DLR Projektträger — Förderangebote und Programme",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2027-01-20",
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "DE"
+      ],
+      "summary": "Richtlinie zur Förderung von Projekten zum Thema „Zell- und Gentherapie für die personalisierte Medizin“ innerhalb der Europäischen Partnerschaft für Personalisierte Medizin Zur Übersicht Gefördert werden soll eine begrenzte Anzahl von transnationalen und interdisziplinären Forschungsverbünden. Die ",
+      "country": "DE",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 0,
+        "confidence": 20,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A pályázat a személyre szabott orvoslás területén innovatív sejt- és génterápiák fejlesztésére összpontosít, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz, amelyeket fejlesztünk.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "partners": [],
+        "risks": [
+          "A pályázat témája nem kapcsolódik a robotikához vagy az AI-hoz.",
+          "Nincs releváns tapasztalatunk a sejt- és génterápiák területén."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat célja innovatív sejt- és génterápiák fejlesztése a személyre szabott orvoslás területén."
+      },
+      "consortium": "required",
+      "first_seen": "2026-12-07T06:54:55.510236Z",
+      "content_hash": "c27fdc418dd2"
+    },
+    {
+      "id": "found:62986f1a2e",
+      "title": "ESA Exploration Science – Call for Concordia Research MD candidates (2027)",
+      "url": "https://explorationscience.esa.int/research-opportunities/esa-exploration-science-call-for-concordia-research-md-candidates-2027/",
+      "source": "foundation",
+      "programme": "ESA Exploration Science — Opportunities",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "EU"
+      ],
+      "summary": "Home » Research Opportunities » ESA Exploration Science – Call for Concordia Research MD candidates (2027) ESA Exploration Science – Call for Concordia Research MD candidates (2027) Publication date: December 2, 2026 · Call open Link to Call",
+      "country": "EU",
+      "fit_score": 30,
+      "fit_verdict": "",
+      "fit_theme": "space_companion",
+      "fit_theme_label": "Space crew companion",
+      "fit_breakdown": {
+        "theme": 10,
+        "packs": 4,
+        "instrument": 8,
+        "conditions": 8,
+        "penalty": 0
+      },
+      "interest_score": 30.0,
+      "interest_hits": [
+        "title: esa",
+        "title: exploration",
+        "(no robot / HRI signal)"
+      ],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötlet, amely összekapcsolja a humanoid fejünket és az ETHEA társaságot az űrkutatással, nem illeszkedik a felhívás célkitűzéseihez, mivel a felhívás nem hívja meg a robotika vagy az AI technológiai fejlesztéseit.",
+        "entity": "PBN Association HU non-profit, mivel a felhívás nem technológiai fejlesztéseket keres.",
+        "partners": [],
+        "risks": [
+          "A felhívás nem a technológiai fejlesztésekre összpontosít, így nem releváns számunkra.",
+          "A pályázati lehetőség nem világos, és a részletek hiányoznak."
+        ],
+        "next_step": "Követni kell a felhívás részleteit, amint elérhetővé válnak.",
+        "summary": "A felhívás a Concordia Kutatási MD jelöltek számára készült az ESA Exploration Science keretében."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:09.557447Z",
+      "content_hash": "0f8eedecdc17"
+    },
+    {
+      "id": "found:b3f7167231",
+      "title": "Accelerated Adaptation: Evaluation Partner – Request for Proposal",
+      "url": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/accelerated-adaptation/funding?tabId=evaluation-partner",
+      "source": "foundation",
+      "programme": "ARIA UK — Funding opportunities",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2026-12-16",
+      "call_budget": 63179999.99999999,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "GB"
+      ],
+      "summary": "Opportunity space Resilient Climate and Ecosystems Home Opportunity spaces Resilient Climate and Ecosystems Accelerated Adaptation Funding Funding open More about: Funding open Close: Funding open There are currently two requests for proposal open in the Accelerated Adaptation programme. Accelerated",
+      "country": "GB",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A javasolt projekt nem illeszkedik a humanoid robotok vagy a társas AI fejlesztésére vonatkozó célokhoz, mivel a felhívás a biodiverzitás megőrzésére és a közszolgáltatásokkal kapcsolatos párbeszédre összpontosít.",
+        "entity": "Nincs megfelelő entitás, mivel a felhívás nem technológiai fejlesztéseket céloz meg.",
+        "partners": [],
+        "risks": [
+          "A felhívás nem technológiai fejlesztéseket keres, így nem releváns számunkra.",
+          "Nincs lehetőségünk a pályázat benyújtására, mivel a célok nem illeszkednek a profilunkhoz."
+        ],
+        "next_step": "Nincs további lépés, mivel a felhívás nem releváns számunkra.",
+        "summary": "A felhívás a biodiverzitás megőrzésére és a közszolgáltatásokkal kapcsolatos párbeszédre irányul."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:14.188620Z",
+      "content_hash": "8e7e2407d4b5"
+    },
+    {
+      "id": "found:26fafe3096",
+      "title": "Large scale not-for-profit European sport event (ERASMUS-SPORT-2027-LSSNCESE)",
+      "url": "https://pafi.hu/p/large-scale-not-for-profit-european-sport-event-erasmus-sport-2027-lssncese",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2027-01-19",
+      "call_budget": 3000000.0,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat Large scale not-for-profit European sport event (ERASMUS-SPORT-2027-LSSNCESE) Mi a pályázat célja? A felhívás európai dimenziójú sportesemények megszervezését támogatja a következő területeken: Önkéntesség a sportban Társadalmi befogadás a sporton keresztül Hátrányos megkü",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 50,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja nagyszabású sportesemények támogatása, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. A mi projektjeink, mint az ETHEA vagy az ETHEA Face, nem illeszkednek a sportesemények keretei közé.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem illeszkedik a technológiai fejlesztéseinkhez.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem a mi szakterületünkre vonatkozik.",
+          "Nincs releváns technológiai elem a pályázatban.",
+          "A pályázat célja nem illeszkedik a humanoid robotokhoz vagy AI platformokhoz."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat nagyszabású, nonprofit európai sportesemények megszervezését támogatja."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.410381Z",
+      "content_hash": "830c9fc9a3f2"
+    },
+    {
+      "id": "found:73545d2073",
+      "title": "EIC Pathfinder",
+      "url": "https://pafi.hu/p/eic-pathfinder-open-horizon-eic-2027-pathfinderopen-two-stage",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat EIC Pathfinder Open (HORIZON-EIC-2027-PATHFINDEROPEN-two-stage) A pályázat az Európai Bizottság Finanszírozási és Pályázati Portálján (EU Funding & Tenders Portal) jelenik meg, a Horizont Európa program EIC Pathfinder Open felhívásaként (azonosító: HORIZON-EIC-2027-PATHFIN",
+      "country": "HU",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": true,
+        "ai_score": 85,
+        "confidence": 70,
+        "is_open_call": true,
+        "tech_explicit": true,
+        "consortium": "optional",
+        "angle": "A pályázat keretében a humanoid fej és az ETHEA társasági AI platform fejlesztésére fókuszálhatunk, különös figyelmet fordítva az egészségügyi alkalmazásokra, például onkológiai támogatásra, ahol a Markusovszky Egyetemi Oktatókórház a klinikai partnerünk lehet.",
+        "entity": "Pannon Business Network Association, mivel a pályázat nonprofit szervezetek számára 100%-os finanszírozást kínál.",
+        "partners": [
+          "Markusovszky Egyetemi Oktatókórház",
+          "egyetemi kutatóintézetek",
+          "technológiai fejlesztő cégek",
+          "egészségügyi szolgáltatók"
+        ],
+        "risks": [
+          "A pályázat részletei hiányosak, ami megnehezíti a pontos tervezést.",
+          "A verseny erős lehet a hasonló projektekkel rendelkező más nonprofit szervezetek között."
+        ],
+        "next_step": "Ellenőrizni kell az EU Funding & Tenders Portalon a pályázat részleteit és határidejét.",
+        "summary": "A pályázat célja innovatív technológiák fejlesztése az EIC Pathfinder keretében."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.410546Z",
+      "content_hash": "deb89bc34329"
+    },
+    {
+      "id": "found:842057e5aa",
+      "title": "ESC-HUMAID-2027-VOLUN – Európai Szolidaritási Testület: önkéntes humanitárius segítségnyújtási tevékenységek (2027)",
+      "url": "https://pafi.hu/p/esc-humaid-2027-volun-europai-szolidaritasi-testulet-onkentes-humanitarius-segitsegnyujtasi-tevekenysegek-2027",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat ESC-HUMAID-2027-VOLUN – Európai Szolidaritási Testület, humanitárius önkéntes tevékenységek Fontos: a rendelkezésre álló forrásszöveg csak az EU Funding & Tenders Portal általános bemutatását tartalmazza. A pályázat konkrét feltételei, határideje és költségvetése nem szere",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 20,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja humanitárius önkéntes tevékenységek támogatása, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. A projektötletünk, amely a humán-humanoid interakcióra épít, nem illeszkedik a pályázati célokhoz.",
+        "entity": "Pannon Business Network Association, mivel non-profit szervezetként 100%-os támogatási arányra jogosult.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket céloz meg, így nem releváns számunkra.",
+          "A pályázati célok nem illeszkednek a mi projektjeinkhez.",
+          "Nincs szükség partnerekre, mivel a pályázat nem technológiai jellegű."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat humanitárius önkéntes tevékenységek támogatására irányul."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.410696Z",
+      "content_hash": "2dc9c8010391"
+    },
+    {
+      "id": "found:7552ee69da",
+      "title": "Volunteering Teams in High Priority Areas (VTHPA) – 2027 (ESC-SOLID-2027-VTHPA)",
+      "url": "https://pafi.hu/p/volunteering-teams-in-high-priority-areas-vthpa-2027-esc-solid-2027-vthpa",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2027-03-04",
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": 5500000.0,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat Volunteering Teams in High Priority Areas (VTHPA) – 2027 Mi a pályázat célja? Az Európai Szolidaritási Testület (ESC) felhívása olyan önkéntes csapatok tevékenységét támogatja, amelyek világosan meghatározott, megoldatlan társadalmi kihívásokra reagálnak. A felhívás célja,",
+      "country": "HU",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja a hátrányos helyzetű fiatalok támogatása és a generációk közötti szolidaritás erősítése, ami nem közvetlenül kapcsolódik a humanoid fejünkhöz vagy az ETHEA társaságunkhoz. A szociális robotok és AI platformunk nem illeszkedik a pályázat keretei közé.",
+        "entity": "Pannon Business Network Association, mivel non-profitként 100%-os támogatási arányt kaphatunk.",
+        "partners": [
+          "oktatási intézmények",
+          "szociális szolgáltatók",
+          "ifjúsági szervezetek"
+        ],
+        "risks": [
+          "a pályázat nem technológiai fejlesztéseket támogat",
+          "a célcsoport nem illeszkedik a robotikai alkalmazásokhoz",
+          "a pályázat fókusza nem a technológiai innovációra irányul"
+        ],
+        "next_step": "Olvassuk el a pályázati útmutatót, hogy megerősítsük a technológiai fejlesztések kizártságát.",
+        "summary": "A pályázat önkéntes csapatok tevékenységét támogatja, amelyek társadalmi kihívásokra reagálnak."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.410862Z",
+      "content_hash": "0d993e3f68c6"
+    },
+    {
+      "id": "found:3778d031b8",
+      "title": "ERASMUS-JMO-2027-OFET-LEARNING-EU – Jean Monnet Tevékenységek: Tanulás az EU-ról (Jean Monnet Actions – Learning EU)",
+      "url": "https://pafi.hu/p/erasmus-jmo-2027-ofet-learning-eu-jean-monnet-tevekenysegek-tanulas-az-eu-rol-jean-monnet-actions-learning-eu",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat ERASMUS-JMO-2027-OFET-LEARNING-EU Mi a pályázat célja? A pályázat az Európai Bizottság Erasmus+ Jean Monnet tevékenységei közé tartozik (azonosító: ERASMUS-JMO-2027-OFET-LEARNING-EU ), és az Európai Unióról szóló tanulást támogatja. Fontos megjegyzés A rendelkezésre álló f",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja az EU-ról való tanulás támogatása, ami nem kapcsolódik közvetlenül a humanoid robotokhoz vagy a társas AI platformokhoz. Ezért a mi projektötleteink, mint például az ETHEA társasági AI vagy az expresszív humanoid fej, nem illeszkednek a pályázat céljához.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem a mi szakterületünkre vonatkozik.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket támogat, így nem releváns számunkra.",
+          "A pályázat célja nem illeszkedik a humanoid robotokhoz vagy a társas AI-hoz.",
+          "Nincs elegendő információ a pályázat részleteiről."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat az Európai Unióról való tanulást támogatja."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.411047Z",
+      "content_hash": "680b3a1a0e01"
+    },
+    {
+      "id": "found:2f2fdd8559",
+      "title": "EU4H-2027-SANTE-01-PJ-11 – EU4Health pályázati felhívás",
+      "url": "https://pafi.hu/p/eu4h-2027-sante-01-pj-11-eu4health-palyazati-felhivas",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat EU4H-2027-SANTE-01-PJ-11 – EU4Health pályázati téma Mi a pályázat célja? A rendelkezésre álló forrásszöveg csak az EU Funding & Tenders Portal általános leírását tartalmazza: a portál az Európai Bizottság által kezelt támogatási programok és közbeszerzések egyetlen belépés",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 54,
+        "confidence": 60,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja a digitális egészségügyi megoldások fejlesztése, amelybe beilleszthető az ETHEA társasági AI platformunk, különösen az onkológiai ellátás területén. A humanoid fejünk és a társasági AI platformunk képes lehet a betegek támogatására és a kommunikáció javítására az egészségügyi környezetben.",
+        "entity": "Pannon Business Network Association, mivel ez a non-profit entitásunk jogosult a 100%-os támogatásra.",
+        "partners": [
+          "egészségügyi intézmények",
+          "kutatóintézetek",
+          "technológiai fejlesztő cégek"
+        ],
+        "risks": [
+          "a pályázati feltételek hiányosak, ami megnehezíti a pontos tervezést",
+          "a verseny erős lehet, mivel sok szervezet érdeklődhet a digitális egészségügyi megoldások iránt"
+        ],
+        "next_step": "Ellenőrizzük a pályázati feltételeket az EU Funding & Tenders Portalon, hogy pontos információkat nyerjünk a benyújtásról.",
+        "summary": "A pályázat digitális egészségügyi megoldások fejlesztésére vonatkozik."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.411197Z",
+      "content_hash": "05f418a15eb7"
+    },
+    {
+      "id": "found:2061b3c9d8",
+      "title": "EU4H-2027-SANTE-01-PJ-04 – EU4Health pályázati felhívás (Európai Bizottság, EU Funding & Tenders Portal)",
+      "url": "https://pafi.hu/p/eu4h-2027-sante-01-pj-04-eu4health-palyazati-felhivas-europai-bizottsag-eu-funding-tenders-portal",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat EU4H-2027-SANTE-01-PJ-04 – EU4Health pályázati felhívás Mi a pályázat célja? A felhívás az Európai Bizottság EU4Health programjához tartozik, amelynek témaazonosítója: EU4H-2027-SANTE-01-PJ-04 . A felhívás konkrét céljáról a rendelkezésre álló forrásszöveg nem tartalmaz ad",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja nem világos, de a társadalmi humán robotika és a társas AI fejlesztése nem szerepel a kiírásban. Ezért nem tudunk konkrét projektötletet kapcsolni a pályázathoz.",
+        "entity": "Pannon Business Network Association, mivel a pályázat civil/nonprofit jellegű.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem kifejezetten technológiai fejlesztésekre vonatkozik.",
+          "A pályázati szöveg hiányos, így nehéz megítélni a versenyképességet."
+        ],
+        "next_step": "Olvassuk el a teljes pályázati kiírást az EU Funding & Tenders Portalon, hogy pontosabb információkat szerezzünk.",
+        "summary": "A pályázat az EU4Health program keretében egészségügyi projekteket támogat."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.411356Z",
+      "content_hash": "07b3d4ec197e"
+    },
+    {
+      "id": "found:2199ec52dd",
+      "title": "EU4H-2027-SANTE-01-PJ-07 – EU4Health pályázati felhívás (EU Funding & Tenders Portal)",
+      "url": "https://pafi.hu/p/eu4h-2027-sante-01-pj-07-eu4health-palyazati-felhivas-eu-funding-tenders-portal",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat EU4H-2027-SANTE-01-PJ-07 – EU4Health pályázati téma A rendelkezésre álló forrásszöveg csak a EU Funding & Tenders Portal általános leírását tartalmazza, a konkrét pályázati téma adatai nem szerepelnek benne. Mi ez az oldal? A Funding and Tenders Portal az Európai Bizottság",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 40,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat szövege nem tartalmaz konkrét információkat a technológiai fejlesztésekről, így a humanoid fej vagy az ETHEA társaság nem illeszkedik a felhívás céljaihoz. A projektötletünk a szociális robotok és az AI platformok fejlesztésére összpontosít, ami nem találkozik a pályázat által megcélzott területekkel.",
+        "entity": "Nincs megfelelő entitás, mivel a pályázat nem illeszkedik a profilunkhoz.",
+        "partners": [],
+        "risks": [
+          "A pályázat szövege nem tartalmaz elegendő információt a pályázati célokról.",
+          "A pályázat nem kifejezetten technológiai fejlesztésekre vonatkozik.",
+          "A pályázat nem tartalmazza a benyújtási határidőt, ami nehezíti a tervezést."
+        ],
+        "next_step": "Ellenőrizni kell a pályázat részleteit a Funding & Tenders Portalon.",
+        "summary": "A pályázat az EU4Health program keretében egészségügyi projekteket támogat."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.411507Z",
+      "content_hash": "fe0d9102e7db"
+    },
+    {
+      "id": "found:a1c6f5846d",
+      "title": "EU4H-2027-SANTE-01-PJ-05 – EU4Health pályázati felhívás (Európai Bizottság)",
+      "url": "https://pafi.hu/p/eu4h-2027-sante-01-pj-05-eu4health-palyazati-felhivas-europai-bizottsag",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat EU4H-2027-SANTE-01-PJ-05 – EU4Health felhívás A forrásként megadott oldal csak az EU Funding & Tenders Portal általános leírását tartalmazta, a felhívás tartalmi részletei (cél, jogosultak, keretösszeg, határidők) nem voltak elérhetők. Mi a pályázat célja? A felhívás az EU",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 54,
+        "confidence": 60,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja a digitális egészségügyi megoldások fejlesztése, amelybe beilleszthető a humanoid fejünk és az ETHEA társasági AI platformunk, különösen az onkológiai ellátás területén. A projekt keretében a humanoid robotunkat használhatnánk a betegek támogatására és a terápiás interakciók javítására.",
+        "entity": "Pannon Business Network Association, mivel a pályázat nonprofit szervezetek számára elérhető, és a 100%-os támogatási arány miatt ez a legelőnyösebb választás.",
+        "partners": [
+          "egyetemi kutatóintézetek",
+          "egészségügyi szolgáltatók",
+          "technológiai fejlesztő cégek",
+          "szakmai szervezetek"
+        ],
+        "risks": [
+          "a pályázat célja nem kifejezetten a robotika vagy AI technológiákra összpontosít",
+          "a pályázati feltételek és határidők nem ismertek",
+          "a verseny erős lehet a hasonló projektekkel"
+        ],
+        "next_step": "Ellenőrizni kell a hivatalos EU Funding & Tenders Portal oldalán a pályázat részleteit és határidejét.",
+        "summary": "A pályázat célja digitális egészségügyi megoldások fejlesztése az EU4Health program keretében."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.411647Z",
+      "content_hash": "a6018a8e9566"
+    },
+    {
+      "id": "found:777c6a7b14",
+      "title": "Quality Label Humanitarian Aid Strand (ESC-HUMAID-2027-QUAL-LABEL)",
+      "url": "https://pafi.hu/p/quality-label-humanitarian-aid-strand-esc-humaid-2027-qual-label",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2028-01-01",
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat Quality Label Humanitarian Aid Strand (ESC-HUMAID-2027-QUAL-LABEL) Mi a pályázat célja? A Quality Label (minőségi címke) igazolja, hogy a szervezet képes magas színvonalú szolidaritási tevékenységet végezni az Európai Önkéntes Humanitárius Segítő Testület elveivel, céljaiv",
+      "country": "HU",
+      "fit_score": 1,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 1,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 1.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 50,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A pályázat célja a minőségi címke megszerzése, amely a humanitárius tevékenységekhez kapcsolódik, így nem illeszkedik a humanoid fej vagy az ETHEA társaságunk által fejlesztett AI platform célkitűzéseihez. A pályázat nem hívja meg a robotika vagy az AI technológiák fejlesztését, így nem tudunk releváns projektötlettel előállni.",
+        "entity": "Pannon Business Network Association, mivel non-profitként 100%-os támogatási arányra vagyunk jogosultak, de a pályázat nem releváns számunkra.",
+        "partners": [],
+        "risks": [
+          "A pályázat nem technológiai fejlesztéseket támogat, így nem tudunk versenyezni.",
+          "A pályázat célja nem illeszkedik a mi szakterületünkhöz.",
+          "A pályázat nem invitál technológiai partnereket."
+        ],
+        "next_step": "Nincs további lépés, mivel a pályázat nem releváns számunkra.",
+        "summary": "A pályázat a humanitárius tevékenységekhez kapcsolódó minőségi címke megszerzésére irányul."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.411803Z",
+      "content_hash": "35a5152b3dec"
+    },
+    {
+      "id": "found:de899b109a",
+      "title": "EU4H-2027-SANTE-01-PJ-08 – EU4Health felhívás (EU Funding & Tenders Portal)",
+      "url": "https://pafi.hu/p/eu4h-2027-sante-01-pj-08-eu4health-felhivas-eu-funding-tenders-portal",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": null,
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": null,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat EU4H-2027-SANTE-01-PJ-08 Mi a pályázat célja? A megadott oldal szövegéből a felhívás tartalma nem olvasható ki. A témakód ( EU4H-2027-SANTE-01-PJ-08 ) az EU4Health program egyik 2027-es projektfelhívására utal, amelyet az Európai Bizottság az EU Funding & Tenders Portálon ",
+      "country": "HU",
+      "fit_score": 0,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 0,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 0.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 54,
+        "confidence": 50,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "optional",
+        "angle": "A projektötletunk a humán-humanoid interakciós intelligencia platformunk (ETHEA) alkalmazására összpontosítana az onkológiai ellátásban, ahol a humanoid fej és a társasági AI segíthetne a betegek támogatásában és a terápiás folyamatokban.",
+        "entity": "Pannon Business Network Association, mivel non-profitként 100%-os támogatási arányra vagyunk jogosultak.",
+        "partners": [
+          "egyetemi kórházak",
+          "egészségügyi technológiai cégek",
+          "szociális szolgáltatók"
+        ],
+        "risks": [
+          "a pályázati szöveg hiányos információkat tartalmaz",
+          "a versenytársak erős jelenléte az egészségügyi technológiai piacon"
+        ],
+        "next_step": "Ellenőrizzük a pályázat részleteit az EU Funding & Tenders Portálon, hogy pontos információkat szerezzünk a benyújtási határidőről és a szükséges dokumentumokról.",
+        "summary": "A pályázat célja az EU4Health program keretében egészségügyi technológiák fejlesztésének támogatása."
+      },
+      "consortium": "optional",
+      "first_seen": "2026-12-07T06:55:19.411950Z",
+      "content_hash": "e01ddf41ae2b"
+    },
+    {
+      "id": "found:53cd6018ca",
+      "title": "EU4Health pályázat a neurodegeneratív betegségek multimodális mesterséges intelligenciával támogatott megelőzési és korai felismerési ökoszisztémájának megtervezésére (EU4H-2027-SANTE-01-PJ-10)",
+      "url": "https://pafi.hu/p/eu4health-palyazat-a-neurodegenerativ-betegsegek-multimodalis-mesterseges-intelligenciaval-tamogatott-megelozesi-es-korai-felismeresi-okoszisztemajanak-megtervezesere-eu4h-2027-sante-01-pj-10",
+      "source": "foundation",
+      "programme": "PAFI — HU civil/nonprofit pályázatok",
+      "call_id": "",
+      "call_title": "",
+      "status": "Open",
+      "action_type": "",
+      "deadline_model": "",
+      "opening_date": null,
+      "deadline": "2027-02-24",
+      "call_budget": null,
+      "contribution_min": null,
+      "contribution_max": 1000000.0,
+      "expected_grants": null,
+      "funding_rate": "100% (typ.)",
+      "funding_rate_note": "foundations and national programmes usually fund full project costs — check the call",
+      "tags": [
+        "HU"
+      ],
+      "summary": "Tartalomjegyzék A pályázat Pályázati felhívás a multimodális MI-vezérelt neurodegeneratív betegség-megelőzési és korai felismerési ökoszisztéma megtervezésére (EU4H-2027-SANTE-01-PJ-10) Mi a pályázat célja? A pályázat célja egy prototípus tudományos, klinikai és etikai ökoszisztéma megtervezése, ame",
+      "country": "HU",
+      "fit_score": 4,
+      "fit_verdict": "",
+      "fit_theme": "",
+      "fit_theme_label": "",
+      "fit_breakdown": {
+        "theme": 0,
+        "packs": 4,
+        "instrument": 0,
+        "conditions": 0,
+        "penalty": 0
+      },
+      "interest_score": 4.0,
+      "interest_hits": [],
+      "interest_for": [],
+      "ai": {
+        "applicable": false,
+        "ai_score": 30,
+        "confidence": 50,
+        "is_open_call": true,
+        "tech_explicit": false,
+        "consortium": "required",
+        "angle": "A pályázat célja a neurodegeneratív betegségek megelőzésére és korai felismerésére irányuló multimodális MI-ökoszisztéma megtervezése, ami nem illeszkedik közvetlenül a humanoid fejünk vagy az ETHEA társaságunk által kínált megoldásokhoz.",
+        "entity": "Pannon Business Network Association, mivel a pályázat civil/nonprofit jellegű és a non-profit szervezetek számára van lehetőség.",
+        "partners": [
+          "egyetemi kutatóintézetek",
+          "klinikai partnerek",
+          "etikai szakértők",
+          "adatkezelési szakemberek"
+        ],
+        "risks": [
+          "a pályázat nem közvetlenül a technológiai fejlesztésre fókuszál",
+          "a pályázat célja nem illeszkedik a humanoid robotikához",
+          "a szükséges partnerségek nehezen elérhetők lehetnek"
+        ],
+        "next_step": "Olvassuk át a pályázati kiírást részletesebben, hogy pontosan megértsük a szükséges partnerségeket és a pályázati követelményeket.",
+        "summary": "A pályázat a neurodegeneratív betegségek multimodális mesterséges intelligenciával támogatott megelőzési és korai felismerési ökoszisztémájának megtervezésére vonatkozik."
+      },
+      "consortium": "required",
+      "first_seen": "2026-12-07T06:55:19.412121Z",
+      "content_hash": "dab070a49fc3"
     }
   ]
 }
